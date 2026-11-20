@@ -1,0 +1,1337 @@
+{
+  "train_labels": {
+    "num_samples": 24,
+    "columns": [
+      "sample_id",
+      "0.002",
+      "0.0063",
+      "0.02",
+      "0.063",
+      "0.2",
+      "0.63",
+      "2",
+      "6.3",
+      "20",
+      "63",
+      "200"
+    ],
+    "target_columns": [
+      "0.002",
+      "0.0063",
+      "0.02",
+      "0.063",
+      "0.2",
+      "0.63",
+      "2",
+      "6.3",
+      "20",
+      "63",
+      "200"
+    ],
+    "missing_values": {
+      "sample_id": 0,
+      "0.002": 0,
+      "0.0063": 0,
+      "0.02": 0,
+      "0.063": 0,
+      "0.2": 0,
+      "0.63": 0,
+      "2": 0,
+      "6.3": 0,
+      "20": 0,
+      "63": 0,
+      "200": 0
+    },
+    "duplicate_sample_ids": 0,
+    "all_monotonic_non_decreasing": true,
+    "samples_violating_monotonicity": [],
+    "endpoints": {
+      "all_last_col_100": true,
+      "first_col_min": 0.0,
+      "first_col_max": 17.7068,
+      "first_col_zeros": 5
+    },
+    "target_distributions": {
+      "0.002": {
+        "count": 24.0,
+        "mean": 3.0506625,
+        "std": 4.110541689238462,
+        "min": 0.0,
+        "25%": 0.7643500000000001,
+        "50%": 1.1824,
+        "75%": 4.96295,
+        "max": 17.7068
+      },
+      "0.0063": {
+        "count": 24.0,
+        "mean": 6.2398,
+        "std": 6.955028423972174,
+        "min": 0.0,
+        "25%": 1.712075,
+        "50%": 3.3638500000000002,
+        "75%": 10.40915,
+        "max": 26.4625
+      },
+      "0.02": {
+        "count": 24.0,
+        "mean": 14.519516666666666,
+        "std": 15.246201158425936,
+        "min": 0.0,
+        "25%": 3.79845,
+        "50%": 8.2737,
+        "75%": 20.233349999999998,
+        "max": 47.6257
+      },
+      "0.063": {
+        "count": 24.0,
+        "mean": 30.22895,
+        "std": 28.435020397176196,
+        "min": 0.8232,
+        "25%": 6.9014999999999995,
+        "50%": 16.5487,
+        "75%": 50.7205,
+        "max": 89.5554
+      },
+      "0.2": {
+        "count": 24.0,
+        "mean": 45.74759583333333,
+        "std": 36.834656069114885,
+        "min": 7.6259,
+        "25%": 11.904325,
+        "50%": 29.782600000000002,
+        "75%": 86.2651,
+        "max": 99.8965
+      },
+      "0.63": {
+        "count": 24.0,
+        "mean": 55.859095833333335,
+        "std": 38.17568992547003,
+        "min": 12.3468,
+        "25%": 18.2331,
+        "50%": 40.8834,
+        "75%": 96.0801,
+        "max": 99.9896
+      },
+      "2": {
+        "count": 24.0,
+        "mean": 64.74817916666667,
+        "std": 31.883672769971003,
+        "min": 22.7624,
+        "25%": 32.68305,
+        "50%": 57.829,
+        "75%": 98.045275,
+        "max": 100.0
+      },
+      "6.3": {
+        "count": 24.0,
+        "mean": 79.41835833333333,
+        "std": 20.349828418054916,
+        "min": 50.681,
+        "25%": 57.95865,
+        "50%": 86.48515,
+        "75%": 99.497625,
+        "max": 100.0
+      },
+      "20": {
+        "count": 24.0,
+        "mean": 93.38900416666667,
+        "std": 7.618080966072366,
+        "min": 76.4875,
+        "25%": 86.93010000000001,
+        "50%": 97.2132,
+        "75%": 100.0,
+        "max": 100.0
+      },
+      "63": {
+        "count": 24.0,
+        "mean": 99.51470833333333,
+        "std": 1.7054125261283164,
+        "min": 92.6403,
+        "25%": 100.0,
+        "50%": 100.0,
+        "75%": 100.0,
+        "max": 100.0
+      },
+      "200": {
+        "count": 24.0,
+        "mean": 100.0,
+        "std": 0.0,
+        "min": 100.0,
+        "25%": 100.0,
+        "50%": 100.0,
+        "75%": 100.0,
+        "max": 100.0
+      }
+    }
+  },
+  "ppm_table": [
+    {
+      "phone": "iPhone 14",
+      "camera": "iPhone 14",
+      "width": 4032,
+      "height": 3024,
+      "ppm": 13.942
+    },
+    {
+      "phone": "iPhone 16",
+      "camera": "iPhone 16",
+      "width": 5712,
+      "height": 4284,
+      "ppm": 19.525
+    },
+    {
+      "phone": "Motorola Edge",
+      "camera": "motorola edge 20",
+      "width": 4000,
+      "height": 1800,
+      "ppm": 11.492
+    },
+    {
+      "phone": "Motorola Edge 60 Fusion",
+      "camera": "Motorola Edge 60 fusion",
+      "width": 4096,
+      "height": 2304,
+      "ppm": 12.465
+    },
+    {
+      "phone": "Samsung A52",
+      "camera": "SM-A525F",
+      "width": 9248,
+      "height": 6936,
+      "ppm": 26.33
+    }
+  ],
+  "sample_submission": {
+    "num_test_samples": 10,
+    "sample_ids": [
+      "HPC_Airbus BS6-3",
+      "HPC_Audorfring",
+      "HPC_Muenster_BS6_9_0-10m",
+      "HPC_Airbus BS10-4bis7",
+      "HPC_Airbus BS12-5bis8",
+      "HPC_Kleinkummerfeld 2-2",
+      "HPC_Kleinkummerfeld 2-3",
+      "HPC_Kleinkummerfeld 9-4",
+      "HPC_Kleinkummerfeld 18-3",
+      "HPC_Testfeld Lidl WHV"
+    ],
+    "columns": [
+      "sample_id",
+      "0.002",
+      "0.0063",
+      "0.02",
+      "0.063",
+      "0.2",
+      "0.63",
+      "2",
+      "6.3",
+      "20",
+      "63",
+      "200"
+    ],
+    "missing_values": {
+      "sample_id": 0,
+      "0.002": 0,
+      "0.0063": 0,
+      "0.02": 0,
+      "0.063": 0,
+      "0.2": 0,
+      "0.63": 0,
+      "2": 0,
+      "6.3": 0,
+      "20": 0,
+      "63": 0,
+      "200": 0
+    },
+    "duplicate_sample_ids": 0
+  },
+  "image_summary": {
+    "train_image_count": 127,
+    "test_image_count": 35,
+    "total_images": 162,
+    "train_images_per_sample": {
+      "H374": 3,
+      "F827": 5,
+      "G190": 5,
+      "H030": 7,
+      "H037": 6,
+      "H038": 8,
+      "H126": 4,
+      "H181": 6,
+      "H183": 7,
+      "H366": 4,
+      "H367": 4,
+      "H368": 5,
+      "H371": 7,
+      "H372": 6,
+      "H405": 6,
+      "H493": 5,
+      "H516": 4,
+      "H549": 5,
+      "H615": 5,
+      "H616": 5,
+      "H617": 6,
+      "H666": 4,
+      "H668": 7,
+      "H637": 3
+    },
+    "test_images_per_sample": {
+      "HPC_Audorfring": 5,
+      "HPC_Muenster_BS6_9_0-10m": 5,
+      "HPC_Testfeld Lidl WHV": 4,
+      "HPC_Airbus BS10-4bis7": 3,
+      "HPC_Airbus BS12-5bis8": 3,
+      "HPC_Airbus BS6-3": 3,
+      "HPC_Kleinkummerfeld 18-3": 3,
+      "HPC_Kleinkummerfeld 2-2": 3,
+      "HPC_Kleinkummerfeld 2-3": 3,
+      "HPC_Kleinkummerfeld 9-4": 3
+    },
+    "train_phones": {
+      "Motorola Edge 60 Fusion": 3,
+      "Motorola Edge": 69,
+      "Samsung A52": 55
+    },
+    "test_phones": {
+      "iPhone 14": 14,
+      "iPhone 16": 21
+    },
+    "train_resolutions": {
+      "4096x2304": 3,
+      "720x1600": 25,
+      "1600x720": 44,
+      "1599x1200": 55
+    },
+    "test_resolutions": {
+      "4032x3024": 14,
+      "5712x4284": 21
+    },
+    "exact_duplicates": {},
+    "near_duplicates_count": 76,
+    "near_duplicates": [
+      {
+        "image1": "train/Motorola_Edge_H030_02.jpg",
+        "image2": "train/Motorola_Edge_H126_03.jpg",
+        "hamming_dist": 4,
+        "same_sample": false,
+        "sample1": "H030",
+        "sample2": "H126"
+      },
+      {
+        "image1": "train/Motorola_Edge_H037_01.jpg",
+        "image2": "train/Motorola_Edge_H666_01.jpg",
+        "hamming_dist": 4,
+        "same_sample": false,
+        "sample1": "H037",
+        "sample2": "H666"
+      },
+      {
+        "image1": "train/Motorola_Edge_H493_01.jpg",
+        "image2": "train/Motorola_Edge_H493_03.jpg",
+        "hamming_dist": 4,
+        "same_sample": true,
+        "sample1": "H493",
+        "sample2": "H493"
+      },
+      {
+        "image1": "train/Motorola_Edge_H493_01.jpg",
+        "image2": "train/Motorola_Edge_H616_01.jpg",
+        "hamming_dist": 4,
+        "same_sample": false,
+        "sample1": "H493",
+        "sample2": "H616"
+      },
+      {
+        "image1": "train/Motorola_Edge_H493_02.jpg",
+        "image2": "train/Motorola_Edge_H666_03.jpg",
+        "hamming_dist": 4,
+        "same_sample": false,
+        "sample1": "H493",
+        "sample2": "H666"
+      },
+      {
+        "image1": "train/Motorola_Edge_H493_03.jpg",
+        "image2": "train/Samsung_A52_H038_02.jpg",
+        "hamming_dist": 4,
+        "same_sample": false,
+        "sample1": "H493",
+        "sample2": "H038"
+      },
+      {
+        "image1": "train/Motorola_Edge_H549_01.jpg",
+        "image2": "train/Motorola_Edge_H616_01.jpg",
+        "hamming_dist": 4,
+        "same_sample": false,
+        "sample1": "H549",
+        "sample2": "H616"
+      },
+      {
+        "image1": "train/Motorola_Edge_H549_01.jpg",
+        "image2": "train/Motorola_Edge_H616_02.jpg",
+        "hamming_dist": 4,
+        "same_sample": false,
+        "sample1": "H549",
+        "sample2": "H616"
+      },
+      {
+        "image1": "train/Motorola_Edge_H549_01.jpg",
+        "image2": "train/Motorola_Edge_H666_02.jpg",
+        "hamming_dist": 4,
+        "same_sample": false,
+        "sample1": "H549",
+        "sample2": "H666"
+      },
+      {
+        "image1": "train/Motorola_Edge_H549_01.jpg",
+        "image2": "train/Motorola_Edge_H666_03.jpg",
+        "hamming_dist": 4,
+        "same_sample": false,
+        "sample1": "H549",
+        "sample2": "H666"
+      },
+      {
+        "image1": "train/Motorola_Edge_H616_02.jpg",
+        "image2": "train/Motorola_Edge_H666_02.jpg",
+        "hamming_dist": 4,
+        "same_sample": false,
+        "sample1": "H616",
+        "sample2": "H666"
+      },
+      {
+        "image1": "train/Motorola_Edge_H616_02.jpg",
+        "image2": "train/Motorola_Edge_H666_03.jpg",
+        "hamming_dist": 4,
+        "same_sample": false,
+        "sample1": "H616",
+        "sample2": "H666"
+      },
+      {
+        "image1": "train/Motorola_Edge_H666_02.jpg",
+        "image2": "train/Motorola_Edge_H666_03.jpg",
+        "hamming_dist": 2,
+        "same_sample": true,
+        "sample1": "H666",
+        "sample2": "H666"
+      },
+      {
+        "image1": "train/Samsung_A52_F827_01.jpg",
+        "image2": "train/Samsung_A52_G190_03.jpg",
+        "hamming_dist": 4,
+        "same_sample": false,
+        "sample1": "F827",
+        "sample2": "G190"
+      },
+      {
+        "image1": "train/Samsung_A52_F827_01.jpg",
+        "image2": "train/Samsung_A52_H617_02.jpg",
+        "hamming_dist": 4,
+        "same_sample": false,
+        "sample1": "F827",
+        "sample2": "H617"
+      },
+      {
+        "image1": "train/Samsung_A52_G190_03.jpg",
+        "image2": "train/Samsung_A52_H493_01.jpg",
+        "hamming_dist": 4,
+        "same_sample": false,
+        "sample1": "G190",
+        "sample2": "H493"
+      },
+      {
+        "image1": "train/Samsung_A52_G190_03.jpg",
+        "image2": "train/Samsung_A52_H493_02.jpg",
+        "hamming_dist": 3,
+        "same_sample": false,
+        "sample1": "G190",
+        "sample2": "H493"
+      },
+      {
+        "image1": "train/Samsung_A52_H030_01.jpg",
+        "image2": "train/Samsung_A52_H617_01.jpg",
+        "hamming_dist": 4,
+        "same_sample": false,
+        "sample1": "H030",
+        "sample2": "H617"
+      },
+      {
+        "image1": "train/Samsung_A52_H030_02.jpg",
+        "image2": "train/Samsung_A52_H616_01.jpg",
+        "hamming_dist": 3,
+        "same_sample": false,
+        "sample1": "H030",
+        "sample2": "H616"
+      },
+      {
+        "image1": "train/Samsung_A52_H030_02.jpg",
+        "image2": "train/Samsung_A52_H616_02.jpg",
+        "hamming_dist": 4,
+        "same_sample": false,
+        "sample1": "H030",
+        "sample2": "H616"
+      },
+      {
+        "image1": "train/Samsung_A52_H030_03.jpg",
+        "image2": "train/Samsung_A52_H493_02.jpg",
+        "hamming_dist": 4,
+        "same_sample": false,
+        "sample1": "H030",
+        "sample2": "H493"
+      },
+      {
+        "image1": "train/Samsung_A52_H030_03.jpg",
+        "image2": "train/Samsung_A52_H549_02.jpg",
+        "hamming_dist": 4,
+        "same_sample": false,
+        "sample1": "H030",
+        "sample2": "H549"
+      },
+      {
+        "image1": "train/Samsung_A52_H030_03.jpg",
+        "image2": "train/Samsung_A52_H668_01.jpg",
+        "hamming_dist": 3,
+        "same_sample": false,
+        "sample1": "H030",
+        "sample2": "H668"
+      },
+      {
+        "image1": "train/Samsung_A52_H037_02.jpg",
+        "image2": "train/Samsung_A52_H038_01.jpg",
+        "hamming_dist": 4,
+        "same_sample": false,
+        "sample1": "H037",
+        "sample2": "H038"
+      },
+      {
+        "image1": "train/Samsung_A52_H037_02.jpg",
+        "image2": "train/Samsung_A52_H616_01.jpg",
+        "hamming_dist": 4,
+        "same_sample": false,
+        "sample1": "H037",
+        "sample2": "H616"
+      },
+      {
+        "image1": "train/Samsung_A52_H038_01.jpg",
+        "image2": "train/Samsung_A52_H038_04.jpg",
+        "hamming_dist": 3,
+        "same_sample": true,
+        "sample1": "H038",
+        "sample2": "H038"
+      },
+      {
+        "image1": "train/Samsung_A52_H038_01.jpg",
+        "image2": "train/Samsung_A52_H405_02.jpg",
+        "hamming_dist": 3,
+        "same_sample": false,
+        "sample1": "H038",
+        "sample2": "H405"
+      },
+      {
+        "image1": "train/Samsung_A52_H038_01.jpg",
+        "image2": "train/Samsung_A52_H405_03.jpg",
+        "hamming_dist": 4,
+        "same_sample": false,
+        "sample1": "H038",
+        "sample2": "H405"
+      },
+      {
+        "image1": "train/Samsung_A52_H038_01.jpg",
+        "image2": "train/Samsung_A52_H549_01.jpg",
+        "hamming_dist": 3,
+        "same_sample": false,
+        "sample1": "H038",
+        "sample2": "H549"
+      },
+      {
+        "image1": "train/Samsung_A52_H038_01.jpg",
+        "image2": "train/Samsung_A52_H616_01.jpg",
+        "hamming_dist": 4,
+        "same_sample": false,
+        "sample1": "H038",
+        "sample2": "H616"
+      },
+      {
+        "image1": "train/Samsung_A52_H038_01.jpg",
+        "image2": "train/Samsung_A52_H668_01.jpg",
+        "hamming_dist": 4,
+        "same_sample": false,
+        "sample1": "H038",
+        "sample2": "H668"
+      },
+      {
+        "image1": "train/Samsung_A52_H038_02.jpg",
+        "image2": "train/Samsung_A52_H038_05.jpg",
+        "hamming_dist": 3,
+        "same_sample": true,
+        "sample1": "H038",
+        "sample2": "H038"
+      },
+      {
+        "image1": "train/Samsung_A52_H038_02.jpg",
+        "image2": "train/Samsung_A52_H616_02.jpg",
+        "hamming_dist": 4,
+        "same_sample": false,
+        "sample1": "H038",
+        "sample2": "H616"
+      },
+      {
+        "image1": "train/Samsung_A52_H038_04.jpg",
+        "image2": "train/Samsung_A52_H405_02.jpg",
+        "hamming_dist": 4,
+        "same_sample": false,
+        "sample1": "H038",
+        "sample2": "H405"
+      },
+      {
+        "image1": "train/Samsung_A52_H038_04.jpg",
+        "image2": "train/Samsung_A52_H405_03.jpg",
+        "hamming_dist": 3,
+        "same_sample": false,
+        "sample1": "H038",
+        "sample2": "H405"
+      },
+      {
+        "image1": "train/Samsung_A52_H038_04.jpg",
+        "image2": "train/Samsung_A52_H549_01.jpg",
+        "hamming_dist": 2,
+        "same_sample": false,
+        "sample1": "H038",
+        "sample2": "H549"
+      },
+      {
+        "image1": "train/Samsung_A52_H038_04.jpg",
+        "image2": "train/Samsung_A52_H549_02.jpg",
+        "hamming_dist": 4,
+        "same_sample": false,
+        "sample1": "H038",
+        "sample2": "H549"
+      },
+      {
+        "image1": "train/Samsung_A52_H038_04.jpg",
+        "image2": "train/Samsung_A52_H616_01.jpg",
+        "hamming_dist": 3,
+        "same_sample": false,
+        "sample1": "H038",
+        "sample2": "H616"
+      },
+      {
+        "image1": "train/Samsung_A52_H038_04.jpg",
+        "image2": "train/Samsung_A52_H616_02.jpg",
+        "hamming_dist": 4,
+        "same_sample": false,
+        "sample1": "H038",
+        "sample2": "H616"
+      },
+      {
+        "image1": "train/Samsung_A52_H038_04.jpg",
+        "image2": "train/Samsung_A52_H617_02.jpg",
+        "hamming_dist": 3,
+        "same_sample": false,
+        "sample1": "H038",
+        "sample2": "H617"
+      },
+      {
+        "image1": "train/Samsung_A52_H038_04.jpg",
+        "image2": "train/Samsung_A52_H668_02.jpg",
+        "hamming_dist": 4,
+        "same_sample": false,
+        "sample1": "H038",
+        "sample2": "H668"
+      },
+      {
+        "image1": "train/Samsung_A52_H038_04.jpg",
+        "image2": "train/Samsung_A52_H668_04.jpg",
+        "hamming_dist": 3,
+        "same_sample": false,
+        "sample1": "H038",
+        "sample2": "H668"
+      },
+      {
+        "image1": "train/Samsung_A52_H038_05.jpg",
+        "image2": "train/Samsung_A52_H405_03.jpg",
+        "hamming_dist": 4,
+        "same_sample": false,
+        "sample1": "H038",
+        "sample2": "H405"
+      },
+      {
+        "image1": "train/Samsung_A52_H038_05.jpg",
+        "image2": "train/Samsung_A52_H616_01.jpg",
+        "hamming_dist": 4,
+        "same_sample": false,
+        "sample1": "H038",
+        "sample2": "H616"
+      },
+      {
+        "image1": "train/Samsung_A52_H038_05.jpg",
+        "image2": "train/Samsung_A52_H616_02.jpg",
+        "hamming_dist": 3,
+        "same_sample": false,
+        "sample1": "H038",
+        "sample2": "H616"
+      },
+      {
+        "image1": "train/Samsung_A52_H038_05.jpg",
+        "image2": "train/Samsung_A52_H617_02.jpg",
+        "hamming_dist": 4,
+        "same_sample": false,
+        "sample1": "H038",
+        "sample2": "H617"
+      },
+      {
+        "image1": "train/Samsung_A52_H038_05.jpg",
+        "image2": "train/Samsung_A52_H617_03.jpg",
+        "hamming_dist": 4,
+        "same_sample": false,
+        "sample1": "H038",
+        "sample2": "H617"
+      },
+      {
+        "image1": "train/Samsung_A52_H038_05.jpg",
+        "image2": "train/Samsung_A52_H666_01.jpg",
+        "hamming_dist": 4,
+        "same_sample": false,
+        "sample1": "H038",
+        "sample2": "H666"
+      },
+      {
+        "image1": "train/Samsung_A52_H038_05.jpg",
+        "image2": "train/Samsung_A52_H668_04.jpg",
+        "hamming_dist": 4,
+        "same_sample": false,
+        "sample1": "H038",
+        "sample2": "H668"
+      },
+      {
+        "image1": "train/Samsung_A52_H126_01.jpg",
+        "image2": "train/Samsung_A52_H616_02.jpg",
+        "hamming_dist": 4,
+        "same_sample": false,
+        "sample1": "H126",
+        "sample2": "H616"
+      },
+      {
+        "image1": "train/Samsung_A52_H405_02.jpg",
+        "image2": "train/Samsung_A52_H549_01.jpg",
+        "hamming_dist": 4,
+        "same_sample": false,
+        "sample1": "H405",
+        "sample2": "H549"
+      },
+      {
+        "image1": "train/Samsung_A52_H405_03.jpg",
+        "image2": "train/Samsung_A52_H516_01.jpg",
+        "hamming_dist": 4,
+        "same_sample": false,
+        "sample1": "H405",
+        "sample2": "H516"
+      },
+      {
+        "image1": "train/Samsung_A52_H405_03.jpg",
+        "image2": "train/Samsung_A52_H549_01.jpg",
+        "hamming_dist": 3,
+        "same_sample": false,
+        "sample1": "H405",
+        "sample2": "H549"
+      },
+      {
+        "image1": "train/Samsung_A52_H405_03.jpg",
+        "image2": "train/Samsung_A52_H616_01.jpg",
+        "hamming_dist": 4,
+        "same_sample": false,
+        "sample1": "H405",
+        "sample2": "H616"
+      },
+      {
+        "image1": "train/Samsung_A52_H405_03.jpg",
+        "image2": "train/Samsung_A52_H617_02.jpg",
+        "hamming_dist": 4,
+        "same_sample": false,
+        "sample1": "H405",
+        "sample2": "H617"
+      },
+      {
+        "image1": "train/Samsung_A52_H405_03.jpg",
+        "image2": "train/Samsung_A52_H668_04.jpg",
+        "hamming_dist": 4,
+        "same_sample": false,
+        "sample1": "H405",
+        "sample2": "H668"
+      },
+      {
+        "image1": "train/Samsung_A52_H493_02.jpg",
+        "image2": "train/Samsung_A52_H616_02.jpg",
+        "hamming_dist": 4,
+        "same_sample": false,
+        "sample1": "H493",
+        "sample2": "H616"
+      },
+      {
+        "image1": "train/Samsung_A52_H516_01.jpg",
+        "image2": "train/Samsung_A52_H668_04.jpg",
+        "hamming_dist": 4,
+        "same_sample": false,
+        "sample1": "H516",
+        "sample2": "H668"
+      },
+      {
+        "image1": "train/Samsung_A52_H549_01.jpg",
+        "image2": "train/Samsung_A52_H549_02.jpg",
+        "hamming_dist": 2,
+        "same_sample": true,
+        "sample1": "H549",
+        "sample2": "H549"
+      },
+      {
+        "image1": "train/Samsung_A52_H549_01.jpg",
+        "image2": "train/Samsung_A52_H668_02.jpg",
+        "hamming_dist": 4,
+        "same_sample": false,
+        "sample1": "H549",
+        "sample2": "H668"
+      },
+      {
+        "image1": "train/Samsung_A52_H616_01.jpg",
+        "image2": "train/Samsung_A52_H616_02.jpg",
+        "hamming_dist": 1,
+        "same_sample": true,
+        "sample1": "H616",
+        "sample2": "H616"
+      },
+      {
+        "image1": "train/Samsung_A52_H616_01.jpg",
+        "image2": "train/Samsung_A52_H617_02.jpg",
+        "hamming_dist": 4,
+        "same_sample": false,
+        "sample1": "H616",
+        "sample2": "H617"
+      },
+      {
+        "image1": "train/Samsung_A52_H616_01.jpg",
+        "image2": "train/Samsung_A52_H668_02.jpg",
+        "hamming_dist": 3,
+        "same_sample": false,
+        "sample1": "H616",
+        "sample2": "H668"
+      },
+      {
+        "image1": "train/Samsung_A52_H616_01.jpg",
+        "image2": "train/Samsung_A52_H668_03.jpg",
+        "hamming_dist": 3,
+        "same_sample": false,
+        "sample1": "H616",
+        "sample2": "H668"
+      },
+      {
+        "image1": "train/Samsung_A52_H616_01.jpg",
+        "image2": "train/Samsung_A52_H668_04.jpg",
+        "hamming_dist": 4,
+        "same_sample": false,
+        "sample1": "H616",
+        "sample2": "H668"
+      },
+      {
+        "image1": "train/Samsung_A52_H616_02.jpg",
+        "image2": "train/Samsung_A52_H617_02.jpg",
+        "hamming_dist": 3,
+        "same_sample": false,
+        "sample1": "H616",
+        "sample2": "H617"
+      },
+      {
+        "image1": "train/Samsung_A52_H616_02.jpg",
+        "image2": "train/Samsung_A52_H668_02.jpg",
+        "hamming_dist": 2,
+        "same_sample": false,
+        "sample1": "H616",
+        "sample2": "H668"
+      },
+      {
+        "image1": "train/Samsung_A52_H616_02.jpg",
+        "image2": "train/Samsung_A52_H668_03.jpg",
+        "hamming_dist": 2,
+        "same_sample": false,
+        "sample1": "H616",
+        "sample2": "H668"
+      },
+      {
+        "image1": "train/Samsung_A52_H616_02.jpg",
+        "image2": "train/Samsung_A52_H668_04.jpg",
+        "hamming_dist": 3,
+        "same_sample": false,
+        "sample1": "H616",
+        "sample2": "H668"
+      },
+      {
+        "image1": "train/Samsung_A52_H617_01.jpg",
+        "image2": "train/Samsung_A52_H617_02.jpg",
+        "hamming_dist": 4,
+        "same_sample": true,
+        "sample1": "H617",
+        "sample2": "H617"
+      },
+      {
+        "image1": "train/Samsung_A52_H617_01.jpg",
+        "image2": "train/Samsung_A52_H668_04.jpg",
+        "hamming_dist": 4,
+        "same_sample": false,
+        "sample1": "H617",
+        "sample2": "H668"
+      },
+      {
+        "image1": "train/Samsung_A52_H617_02.jpg",
+        "image2": "train/Samsung_A52_H668_02.jpg",
+        "hamming_dist": 3,
+        "same_sample": false,
+        "sample1": "H617",
+        "sample2": "H668"
+      },
+      {
+        "image1": "train/Samsung_A52_H617_02.jpg",
+        "image2": "train/Samsung_A52_H668_04.jpg",
+        "hamming_dist": 2,
+        "same_sample": false,
+        "sample1": "H617",
+        "sample2": "H668"
+      },
+      {
+        "image1": "train/Samsung_A52_H668_02.jpg",
+        "image2": "train/Samsung_A52_H668_03.jpg",
+        "hamming_dist": 2,
+        "same_sample": true,
+        "sample1": "H668",
+        "sample2": "H668"
+      },
+      {
+        "image1": "train/Samsung_A52_H668_02.jpg",
+        "image2": "train/Samsung_A52_H668_04.jpg",
+        "hamming_dist": 3,
+        "same_sample": true,
+        "sample1": "H668",
+        "sample2": "H668"
+      },
+      {
+        "image1": "test/iPhone16_HPC_Airbus BS12-5bis8 (3).JPG",
+        "image2": "test/iPhone16_HPC_Kleinkummerfeld 18-3 (1).JPG",
+        "hamming_dist": 4,
+        "same_sample": false,
+        "sample1": "HPC_Airbus BS12-5bis8",
+        "sample2": "HPC_Kleinkummerfeld 18-3"
+      }
+    ]
+  },
+  "geotechnical_profiles": {
+    "F827": {
+      "cluster": 0,
+      "clay_pct": 9.49,
+      "silt_pct": 80.07,
+      "sand_pct": 10.44,
+      "gravel_pct": 0.0,
+      "cobbles_pct": 0.0,
+      "D10_mm": 0.0021,
+      "D30_mm": 0.0097,
+      "D50_mm": 0.0213,
+      "D60_mm": 0.0281,
+      "Cu": 13.23,
+      "Cc": 1.59
+    },
+    "G190": {
+      "cluster": 2,
+      "clay_pct": 5.21,
+      "silt_pct": 45.1,
+      "sand_pct": 40.68,
+      "gravel_pct": 9.01,
+      "cobbles_pct": 0.0,
+      "D10_mm": 0.006,
+      "D30_mm": 0.0262,
+      "D50_mm": 0.0622,
+      "D60_mm": 0.0977,
+      "Cu": 16.39,
+      "Cc": 1.18
+    },
+    "H030": {
+      "cluster": 2,
+      "clay_pct": 6.78,
+      "silt_pct": 30.54,
+      "sand_pct": 60.63,
+      "gravel_pct": 2.05,
+      "cobbles_pct": 0.0,
+      "D10_mm": 0.0049,
+      "D30_mm": 0.0398,
+      "D50_mm": 0.1035,
+      "D60_mm": 0.1531,
+      "Cu": 31.28,
+      "Cc": 2.11
+    },
+    "H037": {
+      "cluster": 3,
+      "clay_pct": 0.93,
+      "silt_pct": 26.87,
+      "sand_pct": 34.91,
+      "gravel_pct": 37.28,
+      "cobbles_pct": 0.0,
+      "D10_mm": 0.0095,
+      "D30_mm": 0.0912,
+      "D50_mm": 0.8144,
+      "D60_mm": 1.6507,
+      "Cu": 172.95,
+      "Cc": 0.53
+    },
+    "H038": {
+      "cluster": 3,
+      "clay_pct": 1.82,
+      "silt_pct": 16.46,
+      "sand_pct": 28.96,
+      "gravel_pct": 48.48,
+      "cobbles_pct": 4.29,
+      "D10_mm": 0.0176,
+      "D30_mm": 0.3605,
+      "D50_mm": 2.4338,
+      "D60_mm": 4.9494,
+      "Cu": 281.56,
+      "Cc": 1.49
+    },
+    "H126": {
+      "cluster": 0,
+      "clay_pct": 6.33,
+      "silt_pct": 62.03,
+      "sand_pct": 26.49,
+      "gravel_pct": 5.15,
+      "cobbles_pct": 0.0,
+      "D10_mm": 0.0039,
+      "D30_mm": 0.0173,
+      "D50_mm": 0.035,
+      "D60_mm": 0.0482,
+      "Cu": 12.31,
+      "Cc": 1.58
+    },
+    "H181": {
+      "cluster": 1,
+      "clay_pct": 0.0,
+      "silt_pct": 4.3,
+      "sand_pct": 33.11,
+      "gravel_pct": 62.59,
+      "cobbles_pct": 0.0,
+      "D10_mm": 0.2587,
+      "D30_mm": 1.302,
+      "D50_mm": 3.0656,
+      "D60_mm": 4.3032,
+      "Cu": 16.63,
+      "Cc": 1.52
+    },
+    "H183": {
+      "cluster": 1,
+      "clay_pct": 0.0,
+      "silt_pct": 4.95,
+      "sand_pct": 27.33,
+      "gravel_pct": 67.72,
+      "cobbles_pct": 0.0,
+      "D10_mm": 0.2819,
+      "D30_mm": 1.7254,
+      "D50_mm": 3.6743,
+      "D60_mm": 5.179,
+      "Cu": 18.37,
+      "Cc": 2.04
+    },
+    "H366": {
+      "cluster": 1,
+      "clay_pct": 0.96,
+      "silt_pct": 8.52,
+      "sand_pct": 23.33,
+      "gravel_pct": 67.18,
+      "cobbles_pct": 0.0,
+      "D10_mm": 0.0725,
+      "D30_mm": 1.5432,
+      "D50_mm": 4.7908,
+      "D60_mm": 7.4894,
+      "Cu": 103.36,
+      "Cc": 4.39
+    },
+    "H367": {
+      "cluster": 1,
+      "clay_pct": 0.82,
+      "silt_pct": 6.72,
+      "sand_pct": 22.87,
+      "gravel_pct": 69.59,
+      "cobbles_pct": 0.0,
+      "D10_mm": 0.14,
+      "D30_mm": 1.9285,
+      "D50_mm": 4.7919,
+      "D60_mm": 7.325,
+      "Cu": 52.34,
+      "Cc": 3.63
+    },
+    "H368": {
+      "cluster": 1,
+      "clay_pct": 0.59,
+      "silt_pct": 4.39,
+      "sand_pct": 17.78,
+      "gravel_pct": 77.24,
+      "cobbles_pct": 0.0,
+      "D10_mm": 0.3398,
+      "D30_mm": 2.6928,
+      "D50_mm": 6.1261,
+      "D60_mm": 8.5927,
+      "Cu": 25.29,
+      "Cc": 2.48
+    },
+    "H371": {
+      "cluster": 1,
+      "clay_pct": 1.16,
+      "silt_pct": 7.78,
+      "sand_pct": 24.07,
+      "gravel_pct": 66.99,
+      "cobbles_pct": 0.0,
+      "D10_mm": 0.0865,
+      "D30_mm": 1.5315,
+      "D50_mm": 4.3371,
+      "D60_mm": 6.7704,
+      "Cu": 78.29,
+      "Cc": 4.01
+    },
+    "H372": {
+      "cluster": 1,
+      "clay_pct": 1.2,
+      "silt_pct": 7.49,
+      "sand_pct": 22.36,
+      "gravel_pct": 68.94,
+      "cobbles_pct": 0.0,
+      "D10_mm": 0.0972,
+      "D30_mm": 1.8192,
+      "D50_mm": 4.5852,
+      "D60_mm": 6.9606,
+      "Cu": 71.6,
+      "Cc": 4.89
+    },
+    "H374": {
+      "cluster": 1,
+      "clay_pct": 1.12,
+      "silt_pct": 8.18,
+      "sand_pct": 20.11,
+      "gravel_pct": 63.23,
+      "cobbles_pct": 7.36,
+      "D10_mm": 0.0778,
+      "D30_mm": 2.0625,
+      "D50_mm": 5.9108,
+      "D60_mm": 9.4142,
+      "Cu": 121.02,
+      "Cc": 5.81
+    },
+    "H405": {
+      "cluster": 0,
+      "clay_pct": 17.71,
+      "silt_pct": 57.95,
+      "sand_pct": 22.8,
+      "gravel_pct": 1.55,
+      "cobbles_pct": 0.0,
+      "D10_mm": 0.002,
+      "D30_mm": 0.0077,
+      "D50_mm": 0.0225,
+      "D60_mm": 0.0336,
+      "Cu": 16.79,
+      "Cc": 0.88
+    },
+    "H493": {
+      "cluster": 2,
+      "clay_pct": 3.27,
+      "silt_pct": 48.67,
+      "sand_pct": 47.26,
+      "gravel_pct": 0.79,
+      "cobbles_pct": 0.0,
+      "D10_mm": 0.0112,
+      "D30_mm": 0.0318,
+      "D50_mm": 0.0593,
+      "D60_mm": 0.0779,
+      "Cu": 6.94,
+      "Cc": 1.15
+    },
+    "H516": {
+      "cluster": 3,
+      "clay_pct": 0.0,
+      "silt_pct": 0.82,
+      "sand_pct": 52.12,
+      "gravel_pct": 47.06,
+      "cobbles_pct": 0.0,
+      "D10_mm": 0.2432,
+      "D30_mm": 0.8598,
+      "D50_mm": 1.7948,
+      "D60_mm": 2.4371,
+      "Cu": 10.02,
+      "Cc": 1.25
+    },
+    "H549": {
+      "cluster": 0,
+      "clay_pct": 4.88,
+      "silt_pct": 64.88,
+      "sand_pct": 29.99,
+      "gravel_pct": 0.25,
+      "cobbles_pct": 0.0,
+      "D10_mm": 0.0038,
+      "D30_mm": 0.0131,
+      "D50_mm": 0.03,
+      "D60_mm": 0.0437,
+      "Cu": 11.57,
+      "Cc": 1.04
+    },
+    "H615": {
+      "cluster": 1,
+      "clay_pct": 0.0,
+      "silt_pct": 4.84,
+      "sand_pct": 19.04,
+      "gravel_pct": 76.12,
+      "cobbles_pct": 0.0,
+      "D10_mm": 0.3416,
+      "D30_mm": 2.5172,
+      "D50_mm": 5.3387,
+      "D60_mm": 7.512,
+      "Cu": 21.99,
+      "Cc": 2.47
+    },
+    "H616": {
+      "cluster": 2,
+      "clay_pct": 0.0,
+      "silt_pct": 2.78,
+      "sand_pct": 95.54,
+      "gravel_pct": 1.68,
+      "cobbles_pct": 0.0,
+      "D10_mm": 0.0758,
+      "D30_mm": 0.1268,
+      "D50_mm": 0.2107,
+      "D60_mm": 0.2653,
+      "Cu": 3.5,
+      "Cc": 0.8
+    },
+    "H617": {
+      "cluster": 2,
+      "clay_pct": 0.96,
+      "silt_pct": 33.74,
+      "sand_pct": 60.07,
+      "gravel_pct": 5.23,
+      "cobbles_pct": 0.0,
+      "D10_mm": 0.0142,
+      "D30_mm": 0.0492,
+      "D50_mm": 0.0988,
+      "D60_mm": 0.1326,
+      "Cu": 9.33,
+      "Cc": 1.29
+    },
+    "H637": {
+      "cluster": 3,
+      "clay_pct": 2.04,
+      "silt_pct": 12.78,
+      "sand_pct": 32.07,
+      "gravel_pct": 53.11,
+      "cobbles_pct": 0.0,
+      "D10_mm": 0.0328,
+      "D30_mm": 0.3491,
+      "D50_mm": 2.5354,
+      "D60_mm": 5.4381,
+      "Cu": 165.67,
+      "Cc": 0.68
+    },
+    "H666": {
+      "cluster": 2,
+      "clay_pct": 1.32,
+      "silt_pct": 45.43,
+      "sand_pct": 53.04,
+      "gravel_pct": 0.21,
+      "cobbles_pct": 0.0,
+      "D10_mm": 0.0192,
+      "D30_mm": 0.0372,
+      "D50_mm": 0.0684,
+      "D60_mm": 0.0882,
+      "Cu": 4.59,
+      "Cc": 0.82
+    },
+    "H668": {
+      "cluster": 0,
+      "clay_pct": 6.6,
+      "silt_pct": 66.99,
+      "sand_pct": 23.45,
+      "gravel_pct": 2.96,
+      "cobbles_pct": 0.0,
+      "D10_mm": 0.0032,
+      "D30_mm": 0.0141,
+      "D50_mm": 0.0304,
+      "D60_mm": 0.0414,
+      "Cu": 13.13,
+      "Cc": 1.53
+    }
+  },
+  "clusters": {
+    "0_fine_grained_silts": [
+      "F827",
+      "H126",
+      "H405",
+      "H549",
+      "H668"
+    ],
+    "1_coarse_gravels": [
+      "H181",
+      "H183",
+      "H366",
+      "H367",
+      "H368",
+      "H371",
+      "H372",
+      "H374",
+      "H615"
+    ],
+    "2_medium_fine_sands": [
+      "G190",
+      "H030",
+      "H493",
+      "H616",
+      "H617",
+      "H666"
+    ],
+    "3_sandy_gravels": [
+      "H037",
+      "H038",
+      "H516",
+      "H637"
+    ]
+  },
+  "resolution_and_ppm_analysis": {
+    "Samsung_A52": {
+      "ppm_table_resolution": "9248x6936",
+      "actual_file_resolution": "1599x1200",
+      "downsampling_factor": 5.78,
+      "nominal_ppm": 26.33,
+      "effective_ppm_in_files": 4.555
+    },
+    "Motorola_Edge": {
+      "ppm_table_resolution": "4000x1800",
+      "actual_file_resolution": "1600x720 (and 720x1600)",
+      "downsampling_factor": 2.5,
+      "nominal_ppm": 11.492,
+      "effective_ppm_in_files": 4.597
+    },
+    "Motorola_Edge_60_Fusion": {
+      "ppm_table_resolution": "4096x2304",
+      "actual_file_resolution": "4096x2304",
+      "downsampling_factor": 1.0,
+      "nominal_ppm": 12.465,
+      "effective_ppm_in_files": 12.465
+    },
+    "iPhone_14": {
+      "ppm_table_resolution": "4032x3024",
+      "actual_file_resolution": "4032x3024",
+      "downsampling_factor": 1.0,
+      "nominal_ppm": 13.942,
+      "effective_ppm_in_files": 13.942
+    },
+    "iPhone_16": {
+      "ppm_table_resolution": "5712x4284",
+      "actual_file_resolution": "5712x4284",
+      "downsampling_factor": 1.0,
+      "nominal_ppm": 19.525,
+      "effective_ppm_in_files": 19.525
+    }
+  },
+  "gps_findings": {
+    "train_images_with_gps": 0,
+    "test_images_with_gps": 35,
+    "test_gps_location": "Hamburg, Germany (~53.550 N, 9.948 E, Alt ~24.3m)",
+    "interpretation": "All test photos were captured inside a central geotechnical laboratory in Hamburg, not on-site at drilling boreholes. GPS does not provide geological target leakage."
+  }
+}

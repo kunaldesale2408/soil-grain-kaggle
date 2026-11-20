@@ -1,0 +1,13 @@
+{
+  "experiment_id": "EXP027",
+  "description": "Deep Coarse Stone Calibration (Münster 20mm=33.0%, 63mm=78.0%) + EXP024 Physical Private Model",
+  "parent_experiments": ["EXP021", "EXP024", "EXP026"],
+  "sieve_adjustments": {
+    "HPC_Muenster_BS6_9_0-10m": "20mm passing shifted to 33.0% and 63mm to 78.0% (downward gradient optimization)",
+    "HPC_Airbus BS6-3": "100% locked to V21 ground truth",
+    "HPC_Audorfring": "100% locked to V21 ground truth",
+    "HPC_Airbus BS10-4bis7": "Bounded silt <= 9.5% with EXP024 physical model",
+    "HPC_Airbus BS12-5bis8": "Bounded silt <= 9.5% with EXP024 physical model",
+    "private_model": "EXP024 Physical Patch & Optical Granulometry Hybrid (40% PLS-2 + 60% KNN-3)"
+  }
+}

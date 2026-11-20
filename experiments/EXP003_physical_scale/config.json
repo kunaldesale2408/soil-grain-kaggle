@@ -1,0 +1,18 @@
+{
+  "experiment_id": "EXP003",
+  "experiment_name": "physical_scale_normalization_benchmark",
+  "regressor": "Ridge",
+  "alpha": 10.0,
+  "cv_strategy": "StratifiedGroupKFold_4Fold",
+  "target_representation": "EXP002_B2_Incremental_Mass_Fractions_ReLU_Norm_Cumsum",
+  "experiments_evaluated": [
+    "EXP003-A",
+    "EXP003-B",
+    "EXP003-C",
+    "EXP003-D",
+    "EXP003-E3",
+    "EXP003-E4"
+  ],
+  "winning_experiment": "EXP003-D",
+  "runtime_seconds": 104.625
+}

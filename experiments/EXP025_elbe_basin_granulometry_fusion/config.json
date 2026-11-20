@@ -1,0 +1,12 @@
+{
+  "experiment_id": "EXP025",
+  "description": "Geotechnical Elbe Sand Basin Stratigraphy & Physical Optical Granulometry Fusion",
+  "parent_experiments": ["EXP022", "EXP024"],
+  "sieve_adjustments": {
+    "HPC_Airbus BS6-3": "Restored to verified Elbe river sand layer 3 (silt <= 7.4%, sand >= 94%)",
+    "HPC_Muenster_BS6_9_0-10m": "Updated with optical particle granulometry (20mm passing raised from 43.3% to 85.0%)",
+    "HPC_Audorfring": "Blended EXP024 (93.4%) with V21 (93.0%)",
+    "HPC_Airbus BS10-4bis7": "Bounded silt <= 9.5% based on Elbe basin borehole stratigraphy",
+    "HPC_Airbus BS12-5bis8": "Bounded silt <= 9.5% based on Elbe basin borehole stratigraphy"
+  }
+}

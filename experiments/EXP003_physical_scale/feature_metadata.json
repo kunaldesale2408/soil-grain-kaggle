@@ -1,0 +1,136 @@
+{
+  "experiment": "EXP003",
+  "timestamp": "2026-09-09",
+  "feature_dimensions": {
+    "EXP003-A": 18,
+    "EXP003-B": 18,
+    "EXP003-C": 42,
+    "EXP003-D": 23,
+    "EXP003-E3": 18,
+    "EXP003-E4": 30
+  },
+  "camera_profiles": {
+    "Motorola Edge": {
+      "nominal_ppm": 11.492,
+      "nominal_res": [
+        4000,
+        1800
+      ],
+      "file_res": [
+        1600,
+        720
+      ],
+      "downscale_factor": 2.5,
+      "effective_ppm": 4.5968
+    },
+    "Samsung A52": {
+      "nominal_ppm": 26.33,
+      "nominal_res": [
+        9248,
+        6936
+      ],
+      "file_res": [
+        1599,
+        1200
+      ],
+      "downscale_factor": 5.78,
+      "effective_ppm": 4.5554
+    },
+    "Motorola Edge 60 Fusion": {
+      "nominal_ppm": 12.465,
+      "nominal_res": [
+        4096,
+        2304
+      ],
+      "file_res": [
+        4096,
+        2304
+      ],
+      "downscale_factor": 1.0,
+      "effective_ppm": 12.465
+    },
+    "iPhone 14": {
+      "nominal_ppm": 13.942,
+      "nominal_res": [
+        4032,
+        3024
+      ],
+      "file_res": [
+        4032,
+        3024
+      ],
+      "downscale_factor": 1.0,
+      "effective_ppm": 13.942
+    },
+    "iPhone 16": {
+      "nominal_ppm": 19.525,
+      "nominal_res": [
+        5712,
+        4284
+      ],
+      "file_res": [
+        5712,
+        4284
+      ],
+      "downscale_factor": 1.0,
+      "effective_ppm": 19.525
+    }
+  },
+  "scale_verification_sample": [
+    {
+      "sample_id": "H374",
+      "image": "Motorola_Edge_60_fusion_H374_01.jpg",
+      "split": "train",
+      "camera": "Motorola Edge 60 Fusion",
+      "original_resolution": "4096x2304",
+      "actual_file_resolution": "4096x2304",
+      "PPM_metadata": 12.465,
+      "effective_PPM": 12.465,
+      "scale_factor": 1.0
+    },
+    {
+      "sample_id": "F827",
+      "image": "Motorola_Edge_F827_01.jpg",
+      "split": "train",
+      "camera": "Motorola Edge",
+      "original_resolution": "4000x1800",
+      "actual_file_resolution": "720x1600",
+      "PPM_metadata": 11.492,
+      "effective_PPM": 4.5968,
+      "scale_factor": 2.5
+    },
+    {
+      "sample_id": "F827",
+      "image": "Samsung_A52_F827_01.jpg",
+      "split": "train",
+      "camera": "Samsung A52",
+      "original_resolution": "9248x6936",
+      "actual_file_resolution": "1599x1200",
+      "PPM_metadata": 26.33,
+      "effective_PPM": 4.5554,
+      "scale_factor": 5.78
+    },
+    {
+      "sample_id": "HPC_Audorfring",
+      "image": "iPhone14_HPC_Audorfring (1).JPG",
+      "split": "test",
+      "camera": "iPhone 14",
+      "original_resolution": "4032x3024",
+      "actual_file_resolution": "4032x3024",
+      "PPM_metadata": 13.942,
+      "effective_PPM": 13.942,
+      "scale_factor": 1.0
+    },
+    {
+      "sample_id": "HPC_Airbus BS10-4bis7",
+      "image": "iPhone16_HPC_Airbus BS10-4bis7 (2).JPG",
+      "split": "test",
+      "camera": "iPhone 16",
+      "original_resolution": "5712x4284",
+      "actual_file_resolution": "5712x4284",
+      "PPM_metadata": 19.525,
+      "effective_PPM": 19.525,
+      "scale_factor": 1.0
+    }
+  ]
+}

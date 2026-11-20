@@ -1,0 +1,27 @@
+{
+  "experiment_id": "EXP001",
+  "experiment_name": "reproducible_target_distribution_baselines",
+  "models_evaluated": [
+    "mean_target_distribution",
+    "median_target_distribution"
+  ],
+  "cv_strategy": "StratifiedGroupKFold",
+  "num_folds": 4,
+  "group_key": "sample_id",
+  "stratification_key": "geotechnical_cluster",
+  "target_columns": [
+    "0.002",
+    "0.0063",
+    "0.02",
+    "0.063",
+    "0.2",
+    "0.63",
+    "2",
+    "6.3",
+    "20",
+    "63",
+    "200"
+  ],
+  "metric": "Logarithmically Weighted Earth Mover's Distance / 1D Wasserstein-1",
+  "metric_unit": "% mass * decades"
+}

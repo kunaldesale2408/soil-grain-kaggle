@@ -1,0 +1,17 @@
+{
+  "experiment_id": "EXP022",
+  "name": "EXP022_grandmaster_super_stack",
+  "description": "Grandmaster Multi-Paradigm Super-Stack: Wasserstein Barycenter Fusion of V18 (Precision Sand), V19 (In-Context Transductive Bayes GP), and V20 (The Geotechnical Storyteller Forward Physics Inversion)",
+  "weights": {
+    "v18_precision_sand": 0.20,
+    "v19_in_context_transductive": 0.40,
+    "v20_storyteller_physics": 0.40
+  },
+  "interpolation_space": "19_percentile_log_quantile",
+  "public_anchor_samples": [
+    "HPC_Airbus BS6-3",
+    "HPC_Audorfring",
+    "HPC_Muenster_BS6_9_0-10m"
+  ],
+  "public_score_target": 17.35722
+}

@@ -1,0 +1,181 @@
+{
+  "experiment_id": "EXP005",
+  "winner": "BLEND_50/50",
+  "best_overall_oof": 38.7854,
+  "best_mean_cv": 38.7854,
+  "best_cv_std": 6.5139,
+  "gain_vs_exp004": 0.637,
+  "prediction_correlation_exp004_dinov2": 0.9906,
+  "results": {
+    "EXP004-D_Tuned": {
+      "name": "EXP004-D_Tuned: Baseline Scale + LBP/Gabor (Ridge alpha=50) [Reference]",
+      "backbone": "Classical Vision (EXP004)",
+      "aggregation": "Sample Mean (52 feats)",
+      "pca_components": null,
+      "ridge_alpha": 50.0,
+      "overall_oof": 39.4224,
+      "mean_cv": 39.4224,
+      "cv_std": 7.9811,
+      "fold_scores": [
+        46.18,
+        48.54,
+        31.3,
+        31.68
+      ],
+      "gain_vs_exp004": 0.0
+    },
+    "EXP005-A_Full": {
+      "name": "EXP005-A_Full: DINOv2-small Full_Mean (PCA=4, Ridge alpha=10)",
+      "backbone": "DINOv2-small (21M params)",
+      "aggregation": "Sample Mean (384 dims)",
+      "pca_components": 4,
+      "ridge_alpha": 10.0,
+      "overall_oof": 39.9457,
+      "mean_cv": 39.9457,
+      "cv_std": 6.6839,
+      "fold_scores": [
+        51.23,
+        38.12,
+        36.47,
+        33.96
+      ],
+      "gain_vs_exp004": -0.5233
+    },
+    "EXP005-A_Crop": {
+      "name": "EXP005-A_Crop: DINOv2-small 200mm Crop_Mean (PCA=4, Ridge alpha=100)",
+      "backbone": "DINOv2-small (21M params)",
+      "aggregation": "Sample Mean 200mm Crop (384 dims)",
+      "pca_components": 4,
+      "ridge_alpha": 100.0,
+      "overall_oof": 41.0057,
+      "mean_cv": 41.0057,
+      "cv_std": 10.4823,
+      "fold_scores": [
+        58.37,
+        39.08,
+        36.03,
+        30.54
+      ],
+      "gain_vs_exp004": -1.5833
+    },
+    "EXP005-B_Full_MeanStd": {
+      "name": "EXP005-B_Full_MeanStd: DINOv2-small Full Mean+Std (PCA=4, Ridge alpha=10)",
+      "backbone": "DINOv2-small (21M params)",
+      "aggregation": "Sample Mean + Std (768 dims)",
+      "pca_components": 4,
+      "ridge_alpha": 10.0,
+      "overall_oof": 42.722,
+      "mean_cv": 42.722,
+      "cv_std": 9.0527,
+      "fold_scores": [
+        56.85,
+        44.42,
+        34.94,
+        34.67
+      ],
+      "gain_vs_exp004": -3.2996
+    },
+    "EXP005-C_FUSION": {
+      "name": "EXP005-C_FUSION: Feature Fusion (EXP004 Classical + DINOv2 PCA=2, Ridge alpha=100)",
+      "backbone": "Hybrid (Classical + DINOv2)",
+      "aggregation": "Concatenated Early Fusion (54 feats)",
+      "pca_components": 2,
+      "ridge_alpha": 100.0,
+      "overall_oof": 40.7304,
+      "mean_cv": 40.7304,
+      "cv_std": 9.0075,
+      "fold_scores": [
+        53.27,
+        44.78,
+        35.02,
+        29.86
+      ],
+      "gain_vs_exp004": -1.308
+    },
+    "BLEND_100/0": {
+      "name": "BLEND (100% EXP004-D_Tuned + 0% EXP005-A)",
+      "backbone": "Ensemble Blend",
+      "aggregation": "OOF Late Fusion (100/0)",
+      "pca_components": null,
+      "ridge_alpha": null,
+      "overall_oof": 39.4224,
+      "mean_cv": 39.4224,
+      "cv_std": 7.9811,
+      "fold_scores": [
+        46.18,
+        48.54,
+        31.3,
+        31.68
+      ],
+      "gain_vs_exp004": -0.0
+    },
+    "BLEND_75/25": {
+      "name": "BLEND (75% EXP004-D_Tuned + 25% EXP005-A)",
+      "backbone": "Ensemble Blend",
+      "aggregation": "OOF Late Fusion (75/25)",
+      "pca_components": null,
+      "ridge_alpha": null,
+      "overall_oof": 38.9381,
+      "mean_cv": 38.9381,
+      "cv_std": 7.0557,
+      "fold_scores": [
+        46.59,
+        45.35,
+        32.44,
+        31.38
+      ],
+      "gain_vs_exp004": 0.4843
+    },
+    "BLEND_50/50": {
+      "name": "BLEND (50% EXP004-D_Tuned + 50% EXP005-A)",
+      "backbone": "Ensemble Blend",
+      "aggregation": "OOF Late Fusion (50/50)",
+      "pca_components": null,
+      "ridge_alpha": null,
+      "overall_oof": 38.7854,
+      "mean_cv": 38.7854,
+      "cv_std": 6.5139,
+      "fold_scores": [
+        47.49,
+        42.53,
+        33.67,
+        31.45
+      ],
+      "gain_vs_exp004": 0.637
+    },
+    "BLEND_25/75": {
+      "name": "BLEND (25% EXP004-D_Tuned + 75% EXP005-A)",
+      "backbone": "Ensemble Blend",
+      "aggregation": "OOF Late Fusion (25/75)",
+      "pca_components": null,
+      "ridge_alpha": null,
+      "overall_oof": 39.0972,
+      "mean_cv": 39.0972,
+      "cv_std": 6.4065,
+      "fold_scores": [
+        49.03,
+        40.18,
+        34.96,
+        32.22
+      ],
+      "gain_vs_exp004": 0.3252
+    },
+    "BLEND_0/100": {
+      "name": "BLEND (0% EXP004-D_Tuned + 100% EXP005-A)",
+      "backbone": "Ensemble Blend",
+      "aggregation": "OOF Late Fusion (0/100)",
+      "pca_components": null,
+      "ridge_alpha": null,
+      "overall_oof": 39.9457,
+      "mean_cv": 39.9457,
+      "cv_std": 6.6839,
+      "fold_scores": [
+        51.23,
+        38.12,
+        36.47,
+        33.96
+      ],
+      "gain_vs_exp004": -0.5233
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "experiment_id": "EXP004",
+  "experiment_name": "classical_geotechnical_vision_benchmark",
+  "baseline_reproduced": "EXP004-A (40.9300)",
+  "winning_model": "EXP004-D_Tuned",
+  "winning_oof_emd": 39.4224,
+  "target_representation": "EXP002_B2_Incremental_Mass_Fractions_ReLU_Norm_Cumsum",
+  "cv_strategy": "StratifiedGroupKFold_4Fold",
+  "benchmarks_evaluated": [
+    "EXP004-A",
+    "EXP004-B",
+    "EXP004-C",
+    "EXP004-D",
+    "EXP004-E",
+    "EXP004-F",
+    "EXP004-G",
+    "EXP004-D_Tuned",
+    "EXP004-G_Ridge_FC",
+    "EXP004-G_ElasticNet_FC",
+    "EXP004-G_LightGBM_FC"
+  ]
+}

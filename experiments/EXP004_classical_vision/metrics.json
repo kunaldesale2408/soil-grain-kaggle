@@ -1,0 +1,208 @@
+{
+  "experiment_id": "EXP004",
+  "winner": "EXP004-D_Tuned",
+  "best_overall_oof": 39.4224,
+  "best_mean_cv": 39.4224,
+  "best_cv_std": 7.9811,
+  "gain_vs_exp003": 1.5076,
+  "results": {
+    "EXP004-A": {
+      "name": "EXP004-A: Baseline Control (EXP003-D exact reproduction)",
+      "paradigm": "Baseline Scale Features",
+      "model_family": "Ridge",
+      "features": 23,
+      "mean_cv": 40.93,
+      "cv_std": 9.1561,
+      "overall_oof": 40.93,
+      "fold_scores": [
+        52.76,
+        46.04,
+        28.87,
+        36.05
+      ],
+      "worst_fold": 0,
+      "worst_fold_score": 52.76,
+      "gain_vs_baseline": -0.0
+    },
+    "EXP004-B": {
+      "name": "EXP004-B: Baseline + Color Features",
+      "paradigm": "Color Augmentation",
+      "model_family": "Ridge",
+      "features": 61,
+      "mean_cv": 42.8437,
+      "cv_std": 11.6103,
+      "overall_oof": 42.8437,
+      "fold_scores": [
+        61.0,
+        44.65,
+        30.96,
+        34.77
+      ],
+      "worst_fold": 0,
+      "worst_fold_score": 61.0,
+      "gain_vs_baseline": -1.9137
+    },
+    "EXP004-C": {
+      "name": "EXP004-C: Baseline + Physical Texture",
+      "paradigm": "Physical Texture (1-20mm)",
+      "model_family": "Ridge",
+      "features": 43,
+      "mean_cv": 42.178,
+      "cv_std": 9.5435,
+      "overall_oof": 42.178,
+      "fold_scores": [
+        54.26,
+        47.71,
+        29.33,
+        37.41
+      ],
+      "worst_fold": 0,
+      "worst_fold_score": 54.26,
+      "gain_vs_baseline": -1.248
+    },
+    "EXP004-D": {
+      "name": "EXP004-D: Baseline + LBP & Gabor (Default alpha=10)",
+      "paradigm": "LBP & Gabor Texture",
+      "model_family": "Ridge",
+      "features": 52,
+      "mean_cv": 42.5516,
+      "cv_std": 7.991,
+      "overall_oof": 42.5516,
+      "fold_scores": [
+        48.01,
+        52.68,
+        33.87,
+        35.64
+      ],
+      "worst_fold": 1,
+      "worst_fold_score": 52.68,
+      "gain_vs_baseline": -1.6216
+    },
+    "EXP004-E": {
+      "name": "EXP004-E: Baseline + Particle Geometry",
+      "paradigm": "Particle / Grain Segmentation",
+      "model_family": "Ridge",
+      "features": 44,
+      "mean_cv": 45.8698,
+      "cv_std": 11.2839,
+      "overall_oof": 45.8698,
+      "fold_scores": [
+        57.31,
+        56.95,
+        33.59,
+        35.63
+      ],
+      "worst_fold": 0,
+      "worst_fold_score": 57.31,
+      "gain_vs_baseline": -4.9398
+    },
+    "EXP004-F": {
+      "name": "EXP004-F: Baseline + Void / Packing Structure",
+      "paradigm": "Pore & Void Packing Structure",
+      "model_family": "Ridge",
+      "features": 37,
+      "mean_cv": 44.2789,
+      "cv_std": 8.7922,
+      "overall_oof": 44.2789,
+      "fold_scores": [
+        55.1,
+        50.59,
+        34.04,
+        37.39
+      ],
+      "worst_fold": 0,
+      "worst_fold_score": 55.1,
+      "gain_vs_baseline": -3.3489
+    },
+    "EXP004-G": {
+      "name": "EXP004-G: Combined Geotechnical Features (All 145)",
+      "paradigm": "All Feature Families Combined",
+      "model_family": "Ridge",
+      "features": 145,
+      "mean_cv": 48.1642,
+      "cv_std": 13.5008,
+      "overall_oof": 48.1642,
+      "fold_scores": [
+        64.47,
+        58.49,
+        35.82,
+        33.87
+      ],
+      "worst_fold": 0,
+      "worst_fold_score": 64.47,
+      "gain_vs_baseline": -7.2342
+    },
+    "EXP004-D_Tuned": {
+      "name": "EXP004-D_Tuned: Baseline + LBP & Gabor (Strong Regularization alpha=50) [WINNER]",
+      "paradigm": "LBP & Sieve-Frequency Gabor",
+      "model_family": "Ridge",
+      "features": 52,
+      "mean_cv": 39.4224,
+      "cv_std": 7.9811,
+      "overall_oof": 39.4224,
+      "fold_scores": [
+        46.18,
+        48.54,
+        31.3,
+        31.68
+      ],
+      "worst_fold": 1,
+      "worst_fold_score": 48.54,
+      "gain_vs_baseline": 1.5076
+    },
+    "EXP004-G_Ridge_FC": {
+      "name": "EXP004-G: Combined Features + Feature Control (Ridge alpha=50)",
+      "paradigm": "All Combined + FC (Ridge)",
+      "model_family": "Ridge",
+      "features": 145,
+      "mean_cv": 43.7805,
+      "cv_std": 7.8045,
+      "overall_oof": 43.7805,
+      "fold_scores": [
+        51.84,
+        51.29,
+        35.29,
+        36.7
+      ],
+      "worst_fold": 0,
+      "worst_fold_score": 51.84,
+      "gain_vs_baseline": -2.8505
+    },
+    "EXP004-G_ElasticNet_FC": {
+      "name": "EXP004-G: Combined Features + Feature Control (ElasticNet alpha=0.5, l1=0.5)",
+      "paradigm": "All Combined + FC (ElasticNet)",
+      "model_family": "ElasticNet",
+      "features": 145,
+      "mean_cv": 44.7368,
+      "cv_std": 9.9346,
+      "overall_oof": 44.7368,
+      "fold_scores": [
+        53.28,
+        55.91,
+        33.72,
+        36.03
+      ],
+      "worst_fold": 1,
+      "worst_fold_score": 55.91,
+      "gain_vs_baseline": -3.8068
+    },
+    "EXP004-G_LightGBM_FC": {
+      "name": "EXP004-G: Combined Features + Feature Control (LightGBM conservative)",
+      "paradigm": "All Combined + FC (LightGBM)",
+      "model_family": "LightGBM",
+      "features": 145,
+      "mean_cv": 44.1242,
+      "cv_std": 11.379,
+      "overall_oof": 44.1242,
+      "fold_scores": [
+        55.28,
+        55.72,
+        32.84,
+        32.65
+      ],
+      "worst_fold": 1,
+      "worst_fold_score": 55.72,
+      "gain_vs_baseline": -3.1942
+    }
+  }
+}

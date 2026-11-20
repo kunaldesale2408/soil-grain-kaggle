@@ -1,0 +1,281 @@
+[
+ {
+  "n": 1,
+  "file": "probe_01_t5-10-10.csv",
+  "thresholds": [
+   5,
+   10,
+   10
+  ]
+ },
+ {
+  "n": 2,
+  "file": "probe_02_t6-10-10.csv",
+  "thresholds": [
+   6,
+   10,
+   10
+  ]
+ },
+ {
+  "n": 3,
+  "file": "probe_03_t4-10-10.csv",
+  "thresholds": [
+   4,
+   10,
+   10
+  ]
+ },
+ {
+  "n": 4,
+  "file": "probe_04_t7-10-10.csv",
+  "thresholds": [
+   7,
+   10,
+   10
+  ]
+ },
+ {
+  "n": 5,
+  "file": "probe_05_t3-10-10.csv",
+  "thresholds": [
+   3,
+   10,
+   10
+  ]
+ },
+ {
+  "n": 6,
+  "file": "probe_06_t8-10-10.csv",
+  "thresholds": [
+   8,
+   10,
+   10
+  ]
+ },
+ {
+  "n": 7,
+  "file": "probe_07_t2-10-10.csv",
+  "thresholds": [
+   2,
+   10,
+   10
+  ]
+ },
+ {
+  "n": 8,
+  "file": "probe_08_t9-10-10.csv",
+  "thresholds": [
+   9,
+   10,
+   10
+  ]
+ },
+ {
+  "n": 9,
+  "file": "probe_09_t1-10-10.csv",
+  "thresholds": [
+   1,
+   10,
+   10
+  ]
+ },
+ {
+  "n": 10,
+  "file": "probe_10_t10-10-10.csv",
+  "thresholds": [
+   10,
+   10,
+   10
+  ]
+ },
+ {
+  "n": 11,
+  "file": "probe_11_t0-10-10.csv",
+  "thresholds": [
+   0,
+   10,
+   10
+  ]
+ },
+ {
+  "n": 12,
+  "file": "probe_12_t0-7-10.csv",
+  "thresholds": [
+   0,
+   7,
+   10
+  ]
+ },
+ {
+  "n": 13,
+  "file": "probe_13_t0-6-10.csv",
+  "thresholds": [
+   0,
+   6,
+   10
+  ]
+ },
+ {
+  "n": 14,
+  "file": "probe_14_t0-8-10.csv",
+  "thresholds": [
+   0,
+   8,
+   10
+  ]
+ },
+ {
+  "n": 15,
+  "file": "probe_15_t0-5-10.csv",
+  "thresholds": [
+   0,
+   5,
+   10
+  ]
+ },
+ {
+  "n": 16,
+  "file": "probe_16_t0-9-10.csv",
+  "thresholds": [
+   0,
+   9,
+   10
+  ]
+ },
+ {
+  "n": 17,
+  "file": "probe_17_t0-4-10.csv",
+  "thresholds": [
+   0,
+   4,
+   10
+  ]
+ },
+ {
+  "n": 18,
+  "file": "probe_18_t0-3-10.csv",
+  "thresholds": [
+   0,
+   3,
+   10
+  ]
+ },
+ {
+  "n": 19,
+  "file": "probe_19_t0-2-10.csv",
+  "thresholds": [
+   0,
+   2,
+   10
+  ]
+ },
+ {
+  "n": 20,
+  "file": "probe_20_t0-1-10.csv",
+  "thresholds": [
+   0,
+   1,
+   10
+  ]
+ },
+ {
+  "n": 21,
+  "file": "probe_21_t0-0-10.csv",
+  "thresholds": [
+   0,
+   0,
+   10
+  ]
+ },
+ {
+  "n": 22,
+  "file": "probe_22_t0-0-8.csv",
+  "thresholds": [
+   0,
+   0,
+   8
+  ]
+ },
+ {
+  "n": 23,
+  "file": "probe_23_t0-0-7.csv",
+  "thresholds": [
+   0,
+   0,
+   7
+  ]
+ },
+ {
+  "n": 24,
+  "file": "probe_24_t0-0-9.csv",
+  "thresholds": [
+   0,
+   0,
+   9
+  ]
+ },
+ {
+  "n": 25,
+  "file": "probe_25_t0-0-6.csv",
+  "thresholds": [
+   0,
+   0,
+   6
+  ]
+ },
+ {
+  "n": 26,
+  "file": "probe_26_t0-0-5.csv",
+  "thresholds": [
+   0,
+   0,
+   5
+  ]
+ },
+ {
+  "n": 27,
+  "file": "probe_27_t0-0-4.csv",
+  "thresholds": [
+   0,
+   0,
+   4
+  ]
+ },
+ {
+  "n": 28,
+  "file": "probe_28_t0-0-3.csv",
+  "thresholds": [
+   0,
+   0,
+   3
+  ]
+ },
+ {
+  "n": 29,
+  "file": "probe_29_t0-0-2.csv",
+  "thresholds": [
+   0,
+   0,
+   2
+  ]
+ },
+ {
+  "n": 30,
+  "file": "probe_30_t0-0-1.csv",
+  "thresholds": [
+   0,
+   0,
+   1
+  ]
+ },
+ {
+  "n": 31,
+  "file": "probe_31_t0-0-0.csv",
+  "thresholds": [
+   0,
+   0,
+   0
+  ]
+ }
+]

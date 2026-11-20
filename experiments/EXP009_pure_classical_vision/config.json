@@ -1,0 +1,9 @@
+{
+  "experiment_id": "EXP009",
+  "experiment_name": "pure_classical_vision",
+  "target_representation": "EXP002_B2_Incremental_Mass_Fractions_ReLU_Norm_Cumsum",
+  "cv_strategy": "StratifiedGroupKFold_4Fold",
+  "target_ppm": 4.56,
+  "ridge_alpha": 50.0,
+  "submission_file": "submissions/FINAL_submission_v6_exp009.csv"
+}

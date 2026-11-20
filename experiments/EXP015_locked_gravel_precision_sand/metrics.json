@@ -1,0 +1,13 @@
+{
+  "cv_mean": 37.87289750366718,
+  "cv_std": 8.24228357001866,
+  "fold_scores": [
+    48.82445359711867,
+    42.5691240529522,
+    28.135465183651203,
+    31.96254718094666
+  ],
+  "gravel_lock_basis": "V11 (proven 52.70581 LB anchor)",
+  "sand_refinement_basis": "V12 precision un-shrinkage (96.5% at 2mm)",
+  "public_lb": 53.46275
+}

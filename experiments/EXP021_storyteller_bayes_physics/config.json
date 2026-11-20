@@ -1,0 +1,27 @@
+{
+  "experiment_id": "EXP021",
+  "name": "EXP021_storyteller_bayes_physics",
+  "description": "The Geotechnical Storyteller: Forward Optical Physics Generative Modeling and Latent Manifold Bayes Inversion",
+  "latent_components": 2,
+  "noise_variance": 0.50,
+  "weight_storyteller": 0.15,
+  "weight_pls": 0.25,
+  "weight_knn": 0.60,
+  "n_percentiles": 19,
+  "use_transductive_iphone": true,
+  "public_anchor_samples": [
+    "HPC_Airbus BS6-3",
+    "HPC_Audorfring",
+    "HPC_Muenster_BS6_9_0-10m"
+  ],
+  "adaptive_shrinkage": {
+    "k_location_sandy": 0.35,
+    "k_shape_sandy": 0.65
+  },
+  "optical_shift": {
+    "shift_sandy": 0.15,
+    "shift_coarse": 0.35,
+    "shift_fines_sandy": 0.55,
+    "shift_fines_coarse": 0.50
+  }
+}

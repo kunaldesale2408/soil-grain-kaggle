@@ -1,0 +1,249 @@
+{
+  "experiment_id": "EXP002",
+  "winner": "B2_bins_relu_norm_cumsum",
+  "best_cv_mean": 42.539,
+  "best_cv_std": 12.6468,
+  "best_overall_oof": 42.539,
+  "benchmark_results": {
+    "A1_direct_cum_raw": {
+      "name": "Strategy A1: Direct Cumulative (Raw Unconstrained)",
+      "target_type": "cumulative",
+      "post_process": "clip_and_pin",
+      "mean_cv": 42.9934,
+      "cv_std": 12.6824,
+      "overall_oof": 42.9934,
+      "fold_scores": [
+        60.8015,
+        49.1387,
+        30.122,
+        31.9115
+      ],
+      "worst_fold": 0,
+      "worst_fold_score": 60.8015,
+      "monotonicity_violations_in_raw": 10,
+      "per_point_mae": {
+        "0.002": 2.679,
+        "0.0063": 4.4373,
+        "0.02": 9.9337,
+        "0.063": 16.7168,
+        "0.2": 16.4135,
+        "0.63": 12.253,
+        "2": 9.5704,
+        "6.3": 8.4025,
+        "20": 4.7163,
+        "63": 0.8663,
+        "200": 0.0
+      }
+    },
+    "A2_direct_cum_monotonic": {
+      "name": "Strategy A2: Direct Cumulative (Monotonic Post-Processing)",
+      "target_type": "cumulative",
+      "post_process": "cumulative_max",
+      "mean_cv": 42.9582,
+      "cv_std": 12.6984,
+      "overall_oof": 42.9582,
+      "fold_scores": [
+        60.8015,
+        49.0872,
+        30.0451,
+        31.8991
+      ],
+      "worst_fold": 0,
+      "worst_fold_score": 60.8015,
+      "monotonicity_violations_in_raw": 0,
+      "per_point_mae": {
+        "0.002": 2.679,
+        "0.0063": 4.4371,
+        "0.02": 9.9252,
+        "0.063": 16.7119,
+        "0.2": 16.3663,
+        "0.63": 12.253,
+        "2": 9.5704,
+        "6.3": 8.4025,
+        "20": 4.7185,
+        "63": 0.8544,
+        "200": 0.0
+      }
+    },
+    "A3_direct_cum_isotonic": {
+      "name": "Strategy A3: Direct Cumulative (Isotonic PAVA Regression)",
+      "target_type": "cumulative",
+      "post_process": "isotonic",
+      "mean_cv": 42.9851,
+      "cv_std": 12.688,
+      "overall_oof": 42.9851,
+      "fold_scores": [
+        60.8015,
+        49.1311,
+        30.0965,
+        31.9115
+      ],
+      "worst_fold": 0,
+      "worst_fold_score": 60.8015,
+      "monotonicity_violations_in_raw": 0,
+      "per_point_mae": {
+        "0.002": 2.6847,
+        "0.0063": 4.4429,
+        "0.02": 9.9309,
+        "0.063": 16.7404,
+        "0.2": 16.3899,
+        "0.63": 12.253,
+        "2": 9.5704,
+        "6.3": 8.3949,
+        "20": 4.7108,
+        "63": 0.8544,
+        "200": 0.0
+      }
+    },
+    "B1_bins_raw_cumsum": {
+      "name": "Strategy B1: Incremental Bins (Raw Cumsum)",
+      "target_type": "bins",
+      "post_process": "raw_cumsum",
+      "mean_cv": 42.9934,
+      "cv_std": 12.6824,
+      "overall_oof": 42.9934,
+      "fold_scores": [
+        60.8015,
+        49.1387,
+        30.122,
+        31.9115
+      ],
+      "worst_fold": 0,
+      "worst_fold_score": 60.8015,
+      "monotonicity_violations_in_raw": 10,
+      "per_point_mae": {
+        "0.002": 2.679,
+        "0.0063": 4.4373,
+        "0.02": 9.9337,
+        "0.063": 16.7168,
+        "0.2": 16.4135,
+        "0.63": 12.253,
+        "2": 9.5704,
+        "6.3": 8.4025,
+        "20": 4.7163,
+        "63": 0.8663,
+        "200": 0.0
+      }
+    },
+    "B2_bins_relu_norm_cumsum": {
+      "name": "Strategy B2: Incremental Bins (ReLU + Simplex Normalization -> Cumsum)",
+      "target_type": "bins",
+      "post_process": "relu_norm_cumsum",
+      "mean_cv": 42.539,
+      "cv_std": 12.6468,
+      "overall_oof": 42.539,
+      "fold_scores": [
+        60.8015,
+        47.7752,
+        29.6203,
+        31.9592
+      ],
+      "worst_fold": 0,
+      "worst_fold_score": 60.8015,
+      "monotonicity_violations_in_raw": 0,
+      "per_point_mae": {
+        "0.002": 2.6583,
+        "0.0063": 4.3964,
+        "0.02": 9.8275,
+        "0.063": 16.4716,
+        "0.2": 16.323,
+        "0.63": 12.0699,
+        "2": 9.4169,
+        "6.3": 8.3369,
+        "20": 4.7165,
+        "63": 0.8637,
+        "200": 0.0
+      }
+    },
+    "C1_compositional_clr": {
+      "name": "Strategy C1: Compositional CLR (Centered Log-Ratio)",
+      "target_type": "clr",
+      "post_process": "clr_inverse",
+      "mean_cv": 47.8747,
+      "cv_std": 16.5788,
+      "overall_oof": 47.8747,
+      "fold_scores": [
+        74.7572,
+        43.5872,
+        29.3972,
+        43.757
+      ],
+      "worst_fold": 0,
+      "worst_fold_score": 74.7572,
+      "monotonicity_violations_in_raw": 0,
+      "per_point_mae": {
+        "0.002": 3.2024,
+        "0.0063": 5.6012,
+        "0.02": 13.0713,
+        "0.063": 19.4263,
+        "0.2": 17.1402,
+        "0.63": 11.8279,
+        "2": 10.5237,
+        "6.3": 9.5729,
+        "20": 4.9022,
+        "63": 0.4878,
+        "200": 0.0
+      }
+    },
+    "C2_compositional_alr": {
+      "name": "Strategy C2: Compositional ALR (Additive Log-Ratio)",
+      "target_type": "alr",
+      "post_process": "alr_inverse",
+      "mean_cv": 47.8747,
+      "cv_std": 16.5788,
+      "overall_oof": 47.8747,
+      "fold_scores": [
+        74.7572,
+        43.5872,
+        29.3972,
+        43.757
+      ],
+      "worst_fold": 0,
+      "worst_fold_score": 74.7572,
+      "monotonicity_violations_in_raw": 0,
+      "per_point_mae": {
+        "0.002": 3.2024,
+        "0.0063": 5.6012,
+        "0.02": 13.0713,
+        "0.063": 19.4263,
+        "0.2": 17.1402,
+        "0.63": 11.8279,
+        "2": 10.5237,
+        "6.3": 9.5729,
+        "20": 4.9022,
+        "63": 0.4878,
+        "200": 0.0
+      }
+    },
+    "D_softmax_projection": {
+      "name": "Strategy D: Simplex-Constrained Softmax Projection",
+      "target_type": "bins",
+      "post_process": "softmax_projection",
+      "mean_cv": 71.1579,
+      "cv_std": 8.8507,
+      "overall_oof": 71.1579,
+      "fold_scores": [
+        84.2423,
+        63.5352,
+        62.5485,
+        74.3057
+      ],
+      "worst_fold": 0,
+      "worst_fold_score": 84.2423,
+      "monotonicity_violations_in_raw": 0,
+      "per_point_mae": {
+        "0.002": 3.0507,
+        "0.0063": 6.2398,
+        "0.02": 14.5172,
+        "0.063": 33.2164,
+        "0.2": 19.0072,
+        "0.63": 15.6006,
+        "2": 20.4783,
+        "6.3": 23.0589,
+        "20": 6.611,
+        "63": 0.4853,
+        "200": 0.0
+      }
+    }
+  }
+}

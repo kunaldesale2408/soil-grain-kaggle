@@ -1,0 +1,189 @@
+{
+  "experiment_id": "EXP003",
+  "winner": "EXP003-D",
+  "best_overall_oof": 40.93,
+  "best_mean_cv": 40.93,
+  "best_cv_std": 9.1561,
+  "results": {
+    "EXP003-A": {
+      "name": "EXP003-A: Current Baseline (Control 256x256)",
+      "description": "Identical to EXP002 B2. Images resized to fixed 256x256 pixels ignoring camera scale.",
+      "num_features": 18,
+      "mean_cv": 42.539,
+      "cv_std": 12.6468,
+      "overall_oof": 42.539,
+      "fold_scores": [
+        60.8015,
+        47.7752,
+        29.6203,
+        31.9592
+      ],
+      "worst_fold": 0,
+      "worst_fold_score": 60.8015,
+      "per_point_mae": {
+        "0.002": 2.6583,
+        "0.0063": 4.3964,
+        "0.02": 9.8275,
+        "0.063": 16.4716,
+        "0.2": 16.323,
+        "0.63": 12.0699,
+        "2": 9.4169,
+        "6.3": 8.3369,
+        "20": 4.7165,
+        "63": 0.8637,
+        "200": 0.0
+      },
+      "improvement_vs_control": -0.0
+    },
+    "EXP003-B": {
+      "name": "EXP003-B: Physical Resolution Normalization",
+      "description": "Images normalized to common physical scale (4.56 px/mm, aspect preserved) before feature extraction.",
+      "num_features": 18,
+      "mean_cv": 44.2666,
+      "cv_std": 12.1453,
+      "overall_oof": 44.2666,
+      "fold_scores": [
+        63.0209,
+        46.9986,
+        33.6156,
+        33.4313
+      ],
+      "worst_fold": 0,
+      "worst_fold_score": 63.0209,
+      "per_point_mae": {
+        "0.002": 2.6174,
+        "0.0063": 4.3658,
+        "0.02": 9.704,
+        "0.063": 16.8321,
+        "0.2": 17.1189,
+        "0.63": 13.1802,
+        "2": 10.2463,
+        "6.3": 8.4512,
+        "20": 5.1254,
+        "63": 0.8957,
+        "200": 0.0
+      },
+      "improvement_vs_control": -1.7276
+    },
+    "EXP003-C": {
+      "name": "EXP003-C: Multi-Scale Physical Features",
+      "description": "Features extracted at 3 physical scales: fine (4.56 px/mm), medium (2.28 px/mm), and coarse (1.14 px/mm).",
+      "num_features": 42,
+      "mean_cv": 44.1986,
+      "cv_std": 11.2601,
+      "overall_oof": 44.1986,
+      "fold_scores": [
+        59.1135,
+        51.0734,
+        33.4556,
+        33.1518
+      ],
+      "worst_fold": 0,
+      "worst_fold_score": 59.1135,
+      "per_point_mae": {
+        "0.002": 2.8538,
+        "0.0063": 4.7285,
+        "0.02": 10.378,
+        "0.063": 16.6869,
+        "0.2": 16.8429,
+        "0.63": 12.7098,
+        "2": 9.723,
+        "6.3": 8.3168,
+        "20": 5.2413,
+        "63": 0.9219,
+        "200": 0.0
+      },
+      "improvement_vs_control": -1.6596
+    },
+    "EXP003-D": {
+      "name": "EXP003-D: Scale-Aware Feature Augmentation",
+      "description": "Original features augmented with explicit camera scale metadata (PPM, log_PPM, FOV dimensions).",
+      "num_features": 23,
+      "mean_cv": 40.93,
+      "cv_std": 9.1561,
+      "overall_oof": 40.93,
+      "fold_scores": [
+        52.7642,
+        46.0362,
+        28.8731,
+        36.0464
+      ],
+      "worst_fold": 0,
+      "worst_fold_score": 52.7642,
+      "per_point_mae": {
+        "0.002": 2.7222,
+        "0.0063": 4.6658,
+        "0.02": 9.9537,
+        "0.063": 16.5209,
+        "0.2": 15.4418,
+        "0.63": 10.0503,
+        "2": 7.6712,
+        "6.3": 8.7467,
+        "20": 5.282,
+        "63": 0.8063,
+        "200": 0.0
+      },
+      "improvement_vs_control": 1.609
+    },
+    "EXP003-E3": {
+      "name": "EXP003-E3: Physical-FOV Normalized Crop (200mm)",
+      "description": "Central 200mm x 200mm real-world crop of pure soil area, removing tray rim and table background.",
+      "num_features": 18,
+      "mean_cv": 42.3231,
+      "cv_std": 9.7942,
+      "overall_oof": 42.3231,
+      "fold_scores": [
+        54.4934,
+        48.8975,
+        30.0626,
+        35.8388
+      ],
+      "worst_fold": 0,
+      "worst_fold_score": 54.4934,
+      "per_point_mae": {
+        "0.002": 2.3388,
+        "0.0063": 3.9097,
+        "0.02": 8.7592,
+        "0.063": 15.4852,
+        "0.2": 16.2583,
+        "0.63": 12.7358,
+        "2": 9.9697,
+        "6.3": 9.2255,
+        "20": 5.1244,
+        "63": 0.8405,
+        "200": 0.0
+      },
+      "improvement_vs_control": 0.2159
+    },
+    "EXP003-E4": {
+      "name": "EXP003-E4: Physical-FOV (200mm) + Multi-Scale Texture",
+      "description": "Central 200mm physical crop combined with dual-scale texture analysis (fine 256x256 + coarse 128x128).",
+      "num_features": 30,
+      "mean_cv": 41.409,
+      "cv_std": 8.3908,
+      "overall_oof": 41.409,
+      "fold_scores": [
+        51.557,
+        47.7685,
+        32.1688,
+        34.1416
+      ],
+      "worst_fold": 0,
+      "worst_fold_score": 51.557,
+      "per_point_mae": {
+        "0.002": 2.4043,
+        "0.0063": 4.0148,
+        "0.02": 8.9113,
+        "0.063": 15.4272,
+        "0.2": 15.888,
+        "0.63": 12.2354,
+        "2": 9.376,
+        "6.3": 8.7078,
+        "20": 4.9927,
+        "63": 0.8614,
+        "200": 0.0
+      },
+      "improvement_vs_control": 1.13
+    }
+  }
+}

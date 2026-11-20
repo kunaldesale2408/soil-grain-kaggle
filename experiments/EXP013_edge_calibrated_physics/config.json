@@ -1,0 +1,8 @@
+{
+  "exp_id": "EXP013",
+  "strategy": "Edge-Calibrated Geotechnical Physics Model",
+  "unshrink_sand_threshold_edge": 25.0,
+  "f_2mm_target": 94.5,
+  "f_6_3mm_target": 98.8,
+  "f_20mm_target": 99.8
+}

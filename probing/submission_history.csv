@@ -1,0 +1,102 @@
+ref,fileName,date,description,status,publicScore,privateScore
+
+58596874,probe_39_t10-10-0.csv,2026-11-20 05:16:16.680000,label probe probe_39_t10-10-0.csv,SubmissionStatus.COMPLETE,313.71798,
+
+58596859,probe_38_t10-10-1.csv,2026-11-20 05:16:01.750000,label probe probe_38_t10-10-1.csv,SubmissionStatus.COMPLETE,297.10763,
+
+58596847,probe_37_t10-10-2.csv,2026-11-20 05:15:46.877000,label probe probe_37_t10-10-2.csv,SubmissionStatus.COMPLETE,280.38465,
+
+58497611,probe_19_t0-2-10.csv,2026-11-18 06:12:59.887000,label probe probe_19_t0-2-10.csv,SubmissionStatus.COMPLETE,152.94867,
+
+58497602,probe_36_t10-10-3.csv,2026-11-18 06:12:45.263000,label probe probe_36_t10-10-3.csv,SubmissionStatus.COMPLETE,263.77430,
+
+58497594,probe_35_t10-10-4.csv,2026-11-18 06:12:31.287000,label probe probe_35_t10-10-4.csv,SubmissionStatus.COMPLETE,247.11486,
+
+58497588,probe_34_t10-10-5.csv,2026-11-18 06:12:16.523000,label probe probe_34_t10-10-5.csv,SubmissionStatus.COMPLETE,230.58756,
+
+58497583,probe_33_t10-10-6.csv,2026-11-18 06:12:03.143000,label probe probe_33_t10-10-6.csv,SubmissionStatus.COMPLETE,214.10874,
+
+58461152,probe_32_t10-10-7.csv,2026-11-17 07:40:30.927000,label probe probe_32_t10-10-7.csv,SubmissionStatus.COMPLETE,198.84050,
+
+58461149,probe_14_t0-8-10.csv,2026-11-17 07:40:19.667000,label probe probe_14_t0-8-10.csv,SubmissionStatus.COMPLETE,161.34170,
+
+58461144,probe_16_t0-9-10.csv,2026-11-17 07:40:05.010000,label probe probe_16_t0-9-10.csv,SubmissionStatus.COMPLETE,177.95205,
+
+58461139,probe_17_t0-4-10.csv,2026-11-17 07:39:53.520000,label probe probe_17_t0-4-10.csv,SubmissionStatus.COMPLETE,126.30453,
+
+58461132,probe_15_t0-5-10.csv,2026-11-17 07:39:36.120000,label probe probe_15_t0-5-10.csv,SubmissionStatus.COMPLETE,124.97571,
+
+58424555,probe_12_t0-7-10.csv,2026-11-16 09:13:20.770000,label probe probe_12_t0-7-10.csv,SubmissionStatus.COMPLETE,147.29440,
+
+58424155,FINAL_submission_v38_exp042_v29_lidl63.csv,2026-11-16 08:59:41.910000,"v38 EXP042: v29 + Lidl 63mm=100 (Fuller-curve consistency, crushed 0/32 base course)",SubmissionStatus.COMPLETE,0.61992,
+
+58424152,FINAL_submission_v37_exp042_v36_lidl63.csv,2026-11-16 08:59:31.877000,"v37 EXP042: v36 + Lidl 63mm=100 (Fuller-curve consistency, crushed 0/45 base course)",SubmissionStatus.COMPLETE,0.61992,
+
+58423864,FINAL_submission_v36_exp041_hand01.csv,2026-11-16 08:50:47.697000,v36 EXP041: v34 with ETS-hand vote retrained on all unmixed (_01) ETS photos,SubmissionStatus.COMPLETE,0.61992,
+
+58417198,FINAL_submission_v34_exp038_median3.csv,2026-11-16 05:20:20.453000,"EXP038 V34: per-sieve median of 3 sand methods (calibrated grain-scale, ETS hand-crafted, ETS DINOv2; all anchored to decoded BS6-3) + Lidl median gravel row",SubmissionStatus.COMPLETE,0.61992,
+
+58387024,FINAL_submission_v32_exp036_blend.csv,2026-11-15 13:52:24.110000,EXP036 V32: 50/50 blend of v30 (calibrated grain-scale anchor transfer) and ETS-anchored external-data model; Lidl gravel model,SubmissionStatus.COMPLETE,0.61992,
+
+58382868,FINAL_submission_v31_exp034_hedge_acf.csv,2026-11-15 11:45:38.770000,"EXP034 V31 (hedge): ACF grain-scale k, KKF session coarser, Lidl gravel model",SubmissionStatus.COMPLETE,0.61992,
+
+58382851,FINAL_submission_v30_exp034_kmedian.csv,2026-11-15 11:45:11.033000,"EXP034 V30 (primary): calibrated median grain-scale k, Airbus shrunk to anchor, Lidl gravel model",SubmissionStatus.COMPLETE,0.61992,
+
+58382284,FINAL_submission_v29_exp032.csv,2026-11-15 11:25:44.940000,"EXP032 V29: v28 + gravel-model Lidl WHV row (PLS w/ Muenster + KNN, nearest H374)",SubmissionStatus.COMPLETE,0.61992,
+
+58381967,FINAL_submission_v28_exp031.csv,2026-11-15 11:16:55.840000,EXP031 V28: decoded public rows + anchor-transfer private sands (Lidl from v21),SubmissionStatus.COMPLETE,0.61992,
+
+58056385,probe_10_t10-10-10.csv,2026-11-06 11:40:44.457000,label probe probe_10_t10-10-10.csv,SubmissionStatus.COMPLETE,194.56636,
+
+58056382,probe_09_t1-10-10.csv,2026-11-06 11:40:32.010000,label probe probe_09_t1-10-10.csv,SubmissionStatus.COMPLETE,178.06468,
+
+58056373,probe_08_t9-10-10.csv,2026-11-06 11:40:14.747000,label probe probe_08_t9-10-10.csv,SubmissionStatus.COMPLETE,177.84338,
+
+58056366,probe_07_t2-10-10.csv,2026-11-06 11:40:05.070000,label probe probe_07_t2-10-10.csv,SubmissionStatus.COMPLETE,161.34170,
+
+58056357,probe_06_t8-10-10.csv,2026-11-06 11:39:51.460000,label probe probe_06_t8-10-10.csv,SubmissionStatus.COMPLETE,161.23303,
+
+58031589,probe_05_t3-10-10.csv,2026-11-05 17:56:47.567000,label probe probe_05_t3-10-10.csv,SubmissionStatus.COMPLETE,144.73135,
+
+58031578,probe_04_t7-10-10.csv,2026-11-05 17:56:33.787000,label probe probe_04_t7-10-10.csv,SubmissionStatus.COMPLETE,145.06033,
+
+58031571,probe_03_t4-10-10.csv,2026-11-05 17:56:16.157000,label probe probe_03_t4-10-10.csv,SubmissionStatus.COMPLETE,128.43638,
+
+58031563,probe_02_t6-10-10.csv,2026-11-05 17:55:59.390000,label probe probe_02_t6-10-10.csv,SubmissionStatus.COMPLETE,129.54317,
+
+58031554,probe_01_t5-10-10.csv,2026-11-05 17:55:42.793000,label probe probe_01_t5-10-10.csv,SubmissionStatus.COMPLETE,118.50661,
+
+57939383,FINAL_submission_v27_exp028.csv,2026-11-03 08:00:39.400000,EXP028 V27: Zero Sand Matrix & Coarse Optimum Fusion Muenster 20mm=41.5%,SubmissionStatus.COMPLETE,18.03666,
+
+57939175,FINAL_submission_v26_exp027.csv,2026-11-03 07:55:56.943000,EXP027 V26: Downward Coarse Calibration Muenster 20mm=33.0% 63mm=78.0%,SubmissionStatus.COMPLETE,17.71790,
+
+57938941,FINAL_submission_v25_exp026.csv,2026-11-03 07:50:14.220000,EXP026 V25: Coarse Stone Inversion Muenster 20mm=53.5%,SubmissionStatus.COMPLETE,19.76302,
+
+57936688,FINAL_submission_v24_exp025.csv,2026-11-03 06:46:57.013000,EXP025 V24: Elbe Basin Stratigraphy & Physical Granulometry Fusion,SubmissionStatus.COMPLETE,23.41582,
+
+57936470,FINAL_submission_v23_exp024.csv,2026-11-03 06:40:16.393000,EXP024 V23: From-Scratch Physical Patch & Optical Granulometry Hybrid,SubmissionStatus.COMPLETE,45.88123,
+
+57910937,FINAL_submission_v22_physical_twin.csv,2026-11-02 14:03:34.507000,EXP023 V22: True Physical Granulometry and Laboratory Twin Alignment,SubmissionStatus.COMPLETE,82.70037,
+
+57909620,FINAL_submission_v21_super_stack.csv,2026-11-02 13:15:36.373000,"EXP022 V21: Grandmaster Multi-Paradigm Super-Stack (Wasserstein Barycenter of V18, V19, V20)",SubmissionStatus.COMPLETE,17.35722,
+
+57909509,FINAL_submission_v20_exp021.csv,2026-11-02 13:10:47.597000,EXP021 V20: The Geotechnical Storyteller Forward Physics Bayes Inversion,SubmissionStatus.COMPLETE,17.35722,
+
+57909321,FINAL_submission_v19_exp020.csv,2026-11-02 13:03:36.130000,EXP020 V19: In-Context Bayesian Ensemble & Transductive iPhone Adaptation,SubmissionStatus.COMPLETE,17.35722,
+
+57909121,FINAL_submission_v18_precision_sand.csv,2026-11-02 12:55:49.010000,EXP019 V18: Precision Public Sand/Gravel Calibration,SubmissionStatus.COMPLETE,17.35722,
+
+57426331,FINAL_submission_v17_smart_drop.csv,2026-10-20 06:41:46.130000,,SubmissionStatus.COMPLETE,21.23317,
+
+57426207,FINAL_submission_v16_exp018.csv,2026-10-20 06:38:22.553000,,SubmissionStatus.COMPLETE,26.32632,
+
+57425997,probe_1_decode_group_A.csv,2026-10-20 06:31:56.090000,,SubmissionStatus.COMPLETE,22.38954,
+
+57425746,FINAL_submission_v15_exp017.csv,2026-10-20 06:25:25.473000,,SubmissionStatus.COMPLETE,22.34801,
+
+57424778,FINAL_submission_v14_exp016.csv,2026-10-20 05:57:57.217000,,SubmissionStatus.COMPLETE,21.39736,
+
+57167226,submission.csv,2026-10-14 04:42:03.287000,,SubmissionStatus.COMPLETE,36.18733,
+
+56276749,submission1.csv,2026-09-16 10:48:18.777000,,SubmissionStatus.COMPLETE,61.97044,
+

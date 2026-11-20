@@ -1,0 +1,14 @@
+{
+  "experiment_id": "EXP011",
+  "model_name": "FULL_GEOTECHNICAL_PHYSICS_CALIBRATION",
+  "overall_oof_emd": 39.46797916094825,
+  "cv_std": 8.024702180546484,
+  "fold_scores": [
+    49.149631862298655,
+    45.46757321193085,
+    30.06161272061998,
+    33.193098848943514
+  ],
+  "ridge_alpha": 50.0,
+  "gain_vs_exp009": 0.9202208390517441
+}

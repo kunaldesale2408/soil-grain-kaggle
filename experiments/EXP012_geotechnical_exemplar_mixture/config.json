@@ -1,0 +1,8 @@
+{
+  "exp_id": "EXP012",
+  "strategy": "Geotechnical Exemplar Mixture & Cross-Validated Blend",
+  "features": "Scale-Normalized DINOv2 (768) + Geotechnical Texture EXP004 (53)",
+  "exemplar_topk": 3,
+  "temperature": 10,
+  "blend_w_exemplar": 0.3
+}

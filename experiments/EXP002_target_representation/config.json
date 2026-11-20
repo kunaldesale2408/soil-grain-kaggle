@@ -1,0 +1,21 @@
+{
+  "experiment_id": "EXP002",
+  "experiment_name": "target_representation_benchmark",
+  "regressor": "Ridge",
+  "regressor_alpha": 10.0,
+  "cv_strategy": "StratifiedGroupKFold",
+  "num_folds": 4,
+  "group_key": "sample_id",
+  "strategies_evaluated": [
+    "A1_direct_cum_raw",
+    "A2_direct_cum_monotonic",
+    "A3_direct_cum_isotonic",
+    "B1_bins_raw_cumsum",
+    "B2_bins_relu_norm_cumsum",
+    "C1_compositional_clr",
+    "C2_compositional_alr",
+    "D_softmax_projection"
+  ],
+  "winning_strategy": "B2_bins_relu_norm_cumsum",
+  "runtime_seconds": 14.1982
+}

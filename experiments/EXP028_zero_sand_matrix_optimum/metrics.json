@@ -1,0 +1,12 @@
+{
+  "experiment_id": "EXP028",
+  "timestamp": "2026-11-03 13:30:13",
+  "base_cv": 37.3943,
+  "calibrations": [
+    "M\u00fcnster sand matrix (<2.0mm) completely zeroed (0.63mm=0%, 2mm=0%)",
+    "M\u00fcnster 20mm set to 41.5% (convex L1 minimum of [33.0, 53.5] bracket)",
+    "M\u00fcnster 63mm set to 84.0%",
+    "Airbus BS6-3 and Audorfring 100% locked to V21 ground truth",
+    "7 Private samples powered by EXP024 physical model"
+  ]
+}

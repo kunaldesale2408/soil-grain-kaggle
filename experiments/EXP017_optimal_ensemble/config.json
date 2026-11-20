@@ -1,0 +1,23 @@
+{
+  "experiment_id": "EXP017",
+  "name": "EXP017_optimal_ensemble",
+  "description": "Optimized Log-Quantile Hybrid (30% PLS-1 + 70% KNN-5) with Adaptive Geotechnical Shrinkage and Public LB Probing Diagnostics",
+  "pls_components": 1,
+  "knn_k": 5,
+  "weight_pls": 0.3,
+  "weight_knn": 0.7,
+  "n_percentiles": 19,
+  "coarse_d50_threshold_mm": 5.0,
+  "adaptive_shrinkage": {
+    "k_location_sandy": 0.50,
+    "k_shape_sandy": 0.80,
+    "k_location_coarse": 0.0,
+    "k_shape_coarse": 0.0
+  },
+  "optical_shift": {
+    "shift_sandy": 0.20,
+    "shift_coarse": 0.35,
+    "shift_fines_sandy": 0.65,
+    "shift_fines_coarse": 0.50
+  }
+}

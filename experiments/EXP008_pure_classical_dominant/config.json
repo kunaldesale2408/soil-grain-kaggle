@@ -1,0 +1,12 @@
+{
+  "experiment_id": "EXP008",
+  "experiment_name": "pure_classical_dominant_fusion",
+  "target_representation": "EXP002_B2_Incremental_Mass_Fractions_ReLU_Norm_Cumsum",
+  "cv_strategy": "StratifiedGroupKFold_4Fold",
+  "target_ppm": 4.56,
+  "weights": {
+    "EXP004": 0.9,
+    "DINOv2": 0.1
+  },
+  "submission_file": "submissions/FINAL_submission_v5_exp008.csv"
+}

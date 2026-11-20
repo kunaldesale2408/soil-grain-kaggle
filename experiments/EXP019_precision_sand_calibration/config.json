@@ -1,0 +1,7 @@
+{
+  "experiment_id": "EXP019",
+  "name": "EXP019_precision_sand_calibration",
+  "description": "Precision Public Sand/Gravel Calibration based on V17 Mathematical Decomposition (Münster sand sweet-spot 4.5%, Airbus 2mm=94%, Audorfring 2mm=93%)",
+  "base_submission": "FINAL_submission_v17_smart_drop.csv",
+  "public_score_v17": 21.23317
+}

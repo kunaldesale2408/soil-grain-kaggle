@@ -1,0 +1,53 @@
+{
+  "experiment_id": "EXP006",
+  "winning_model": "TRI_FUSION_50_RGB_30_GRAY_20_GEO",
+  "overall_oof_emd": 40.17728219511951,
+  "mean_cv_emd": 40.17728219511951,
+  "cv_std": 9.990535075532469,
+  "fold_scores": [
+    55.71180184632189,
+    42.156019780228654,
+    31.99046567092685,
+    30.850841483000675
+  ],
+  "gain_vs_exp005": -1.391882195119507,
+  "gain_vs_exp004": -0.7548821951195066,
+  "pipelines": {
+    "pipeline_1_rgb_dino": {
+      "name": "RGB DINOv2 (CLS + Patch)",
+      "pca_components": 2,
+      "ridge_alpha": 5.0,
+      "oof_emd": 40.341018453796124,
+      "fold_scores": [
+        56.31420666897683,
+        40.81489083196737,
+        32.23425010912323,
+        32.000726205117076
+      ]
+    },
+    "pipeline_2_gray_dino": {
+      "name": "Grayscale DINOv2 (CLS + Patch)",
+      "pca_components": 2,
+      "ridge_alpha": 5.0,
+      "oof_emd": 40.923831708509475,
+      "fold_scores": [
+        57.89815050424111,
+        41.19926061488213,
+        31.84446322591577,
+        32.753452488998875
+      ]
+    },
+    "pipeline_3_geotech": {
+      "name": "Domain-Invariant Geotechnical Texture",
+      "features_count": 21,
+      "ridge_alpha": 30.0,
+      "oof_emd": 42.0077264285726,
+      "fold_scores": [
+        51.15305223496221,
+        48.060909731303475,
+        35.112780422721315,
+        33.704163325303405
+      ]
+    }
+  }
+}

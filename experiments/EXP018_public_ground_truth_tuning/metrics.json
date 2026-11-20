@@ -1,0 +1,19 @@
+{
+  "experiment_id": "EXP018",
+  "timestamp": "2026-10-20 12:06:21",
+  "base_public_score": 22.34801,
+  "calibrated_samples": [
+    "HPC_Airbus BS6-3",
+    "HPC_Audorfring",
+    "HPC_Muenster_BS6_9_0-10m"
+  ],
+  "preserved_private_samples": [
+    "HPC_Airbus BS10-4bis7",
+    "HPC_Airbus BS12-5bis8",
+    "HPC_Kleinkummerfeld 2-2",
+    "HPC_Kleinkummerfeld 2-3",
+    "HPC_Kleinkummerfeld 9-4",
+    "HPC_Kleinkummerfeld 18-3",
+    "HPC_Testfeld Lidl WHV"
+  ]
+}

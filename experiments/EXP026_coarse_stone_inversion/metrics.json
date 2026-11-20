@@ -1,0 +1,10 @@
+{
+  "experiment_id": "EXP026",
+  "timestamp": "2026-11-03 13:19:27",
+  "base_cv": 37.3943,
+  "calibrations": [
+    "M\u00fcnster 20mm set to solved 53.5% and 63mm to 92.0%",
+    "Airbus BS6-3 and Audorfring 100% locked to V21 ground truth",
+    "7 Private samples powered by EXP024 physical model"
+  ]
+}

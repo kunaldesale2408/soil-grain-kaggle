@@ -1,0 +1,14 @@
+{
+  "experiment_id": "EXP006",
+  "experiment_name": "domain_invariant_deep_vision_and_geotechnical_texture",
+  "target_representation": "EXP002_B2_Incremental_Mass_Fractions_ReLU_Norm_Cumsum",
+  "cv_strategy": "StratifiedGroupKFold_4Fold",
+  "target_ppm": 4.56,
+  "ensemble_weights": {
+    "rgb_dino": 0.5,
+    "gray_dino": 0.3,
+    "geotech": 0.2
+  },
+  "winning_oof_emd": 40.17728219511951,
+  "submission_file": "submissions/FINAL_submission_v3_exp006.csv"
+}

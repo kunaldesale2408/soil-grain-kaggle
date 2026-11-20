@@ -1,0 +1,130 @@
+[
+ {
+  "file": "probe_12_t0-7-10.csv",
+  "thresholds": [
+   0,
+   7,
+   10
+  ]
+ },
+ {
+  "file": "probe_15_t0-5-10.csv",
+  "thresholds": [
+   0,
+   5,
+   10
+  ]
+ },
+ {
+  "file": "probe_17_t0-4-10.csv",
+  "thresholds": [
+   0,
+   4,
+   10
+  ]
+ },
+ {
+  "file": "probe_16_t0-9-10.csv",
+  "thresholds": [
+   0,
+   9,
+   10
+  ]
+ },
+ {
+  "file": "probe_14_t0-8-10.csv",
+  "thresholds": [
+   0,
+   8,
+   10
+  ]
+ },
+ {
+  "file": "probe_32_t10-10-7.csv",
+  "thresholds": [
+   10,
+   10,
+   7
+  ]
+ },
+ {
+  "file": "probe_33_t10-10-6.csv",
+  "thresholds": [
+   10,
+   10,
+   6
+  ]
+ },
+ {
+  "file": "probe_34_t10-10-5.csv",
+  "thresholds": [
+   10,
+   10,
+   5
+  ]
+ },
+ {
+  "file": "probe_35_t10-10-4.csv",
+  "thresholds": [
+   10,
+   10,
+   4
+  ]
+ },
+ {
+  "file": "probe_36_t10-10-3.csv",
+  "thresholds": [
+   10,
+   10,
+   3
+  ]
+ },
+ {
+  "file": "probe_19_t0-2-10.csv",
+  "thresholds": [
+   0,
+   2,
+   10
+  ]
+ },
+ {
+  "file": "probe_37_t10-10-2.csv",
+  "thresholds": [
+   10,
+   10,
+   2
+  ]
+ },
+ {
+  "file": "probe_38_t10-10-1.csv",
+  "thresholds": [
+   10,
+   10,
+   1
+  ]
+ },
+ {
+  "file": "probe_39_t10-10-0.csv",
+  "thresholds": [
+   10,
+   10,
+   0
+  ]
+ },
+ {
+  "file": "probe_20_t0-1-10.csv",
+  "thresholds": [
+   0,
+   1,
+   10
+  ]
+ },
+ {
+  "file": "probe_21_t0-0-10.csv",
+  "thresholds": [
+   0,
+   0,
+   10
+  ]
+ }
+]

@@ -1,0 +1,8 @@
+{
+  "exp_id": "EXP015",
+  "strategy": "Locked-Gravel Precision Sand Model",
+  "gravel_status": "100% locked to V11",
+  "sand_f2_target": 96.5,
+  "sand_f6_3_target": 99.2,
+  "sand_f20_target": 99.9
+}

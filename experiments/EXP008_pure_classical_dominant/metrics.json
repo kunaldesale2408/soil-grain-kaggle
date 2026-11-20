@@ -1,0 +1,17 @@
+{
+  "experiment_id": "EXP008",
+  "model_name": "PURE_CLASSICAL_DOMINANT_90_EXP4_10_DINO",
+  "overall_oof_emd": 39.978259350623325,
+  "cv_std": 8.010273702659395,
+  "fold_scores": [
+    48.82415940661349,
+    47.10439055228764,
+    32.18375640338759,
+    31.800731040204607
+  ],
+  "weights": {
+    "EXP004": 0.9,
+    "DINOv2": 0.1
+  },
+  "gain_vs_exp004": 0.4099166604349591
+}

@@ -1,0 +1,30 @@
+{
+  "experiment_id": "EXP016",
+  "name": "EXP016_log_quantile_shrinkage",
+  "description": "Log-Quantile Regression with Multi-Scale Physical Features, Outlier Rejection, PLS/KNN Ensemble, and Bayesian Prior Shrinkage",
+  "target_ppm": 4.0,
+  "crop_fraction": 0.6,
+  "n_laplacian_levels": 7,
+  "morph_radii_px": [2, 4, 8, 16, 32],
+  "camera_augmentations": true,
+  "camera_outlier_z_thresh": 3.5,
+  "n_percentiles": 19,
+  "pls_components": 3,
+  "knn_k": 3,
+  "coarse_d50_threshold_mm": 5.0,
+  "bayesian_shrinkage": {
+    "k_location": 0.65,
+    "k_shape": 1.0
+  },
+  "calibration_shift": {
+    "shift_sandy": 0.20,
+    "shift_coarse": 0.35,
+    "shift_fines_sandy": 0.65,
+    "shift_fines_coarse": 0.50
+  },
+  "geological_bounds": {
+    "enforce_sandy_zero_stones": true,
+    "sandy_max_stones_20mm": 0.5,
+    "sandy_max_stones_63mm": 0.0
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "experiment_id": "EXP001",
+  "runtime_seconds": 0.01106,
+  "models": {
+    "mean_target_baseline": {
+      "fold_scores": [
+        96.1127,
+        90.5966,
+        82.4756,
+        79.5352
+      ],
+      "cv_mean": 87.18,
+      "cv_std": 6.5582,
+      "overall_oof_cv": 87.18
+    },
+    "median_target_baseline": {
+      "fold_scores": [
+        98.2919,
+        85.5809,
+        81.2551,
+        80.5383
+      ],
+      "cv_mean": 86.4166,
+      "cv_std": 7.1224,
+      "overall_oof_cv": 86.4166
+    }
+  },
+  "best_model": "median_target_baseline",
+  "best_cv_score": 86.4166,
+  "cv_improvement_over_mean": 0.7634
+}

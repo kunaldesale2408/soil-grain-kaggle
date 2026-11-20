@@ -1,0 +1,13 @@
+{
+  "experiment_id": "EXP028",
+  "description": "Zero Sand Matrix & Coarse Optimum Fusion (Münster 2mm=0%, 20mm=41.5%, 63mm=84.0%) + EXP024 Physical Private Model",
+  "parent_experiments": ["EXP021", "EXP024", "EXP026", "EXP027"],
+  "sieve_adjustments": {
+    "HPC_Muenster_BS6_9_0-10m": "0.63mm=0.0%, 2.0mm=0.0% (zero sand matrix), 20mm=41.5% (convex L1 minimum), 63mm=84.0%",
+    "HPC_Airbus BS6-3": "100% locked to V21 ground truth",
+    "HPC_Audorfring": "100% locked to V21 ground truth",
+    "HPC_Airbus BS10-4bis7": "Bounded silt <= 9.5% with EXP024 physical model",
+    "HPC_Airbus BS12-5bis8": "Bounded silt <= 9.5% with EXP024 physical model",
+    "private_model": "EXP024 Physical Patch & Optical Granulometry Hybrid (40% PLS-2 + 60% KNN-3)"
+  }
+}

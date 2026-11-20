@@ -1,0 +1,11 @@
+# Competition data (Kaggle licence: not redistributed) - download with the Kaggle CLI, see README
+data/
+
+# External ETS photogranulometry images live outside this repo (D:/Kaggle/external_ets)
+external_ets/
+
+# Python / tooling
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/

@@ -1,0 +1,15 @@
+{
+  "experiment_id": "EXP010",
+  "model_name": "GEOTECHNICALLY_CALIBRATED_PURE_CLASSICAL_VISION",
+  "overall_oof_emd": 39.612376517051956,
+  "cv_std": 8.079152523554166,
+  "fold_scores": [
+    49.035771620585,
+    46.0493547753095,
+    30.08844643881551,
+    33.27593323349779
+  ],
+  "ridge_alpha": 50.0,
+  "features_count": 52,
+  "gain_vs_exp009": 0.7758234829480415
+}

@@ -1,0 +1,14 @@
+{
+  "experiment_id": "EXP009",
+  "model_name": "PURE_CLASSICAL_VISION_100_EXP4",
+  "overall_oof_emd": 40.388176011058285,
+  "cv_std": 7.966708522229388,
+  "fold_scores": [
+    48.46042611394424,
+    48.24229368075165,
+    32.10813458107478,
+    32.74184966846249
+  ],
+  "ridge_alpha": 50.0,
+  "features_count": 52
+}

@@ -1,0 +1,9 @@
+{
+  "weights": {
+    "v18_precision_sand": 0.2,
+    "v19_in_context_transductive": 0.4,
+    "v20_storyteller_physics": 0.4
+  },
+  "public_score_target": 17.35722,
+  "runtime_s": 0.02
+}

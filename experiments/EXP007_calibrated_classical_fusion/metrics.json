@@ -1,0 +1,30 @@
+{
+  "experiment_id": "EXP007",
+  "model_name": "CALIBRATED_CLASSICAL_DOMINANT_FUSION_75_EXP4_25_DINO",
+  "overall_oof_emd": 39.523717088288876,
+  "cv_std": 8.341507919833793,
+  "fold_scores": [
+    49.96335542347308,
+    45.39753585959162,
+    32.307940339456316,
+    30.426036730634465
+  ],
+  "weights": {
+    "EXP004": 0.75,
+    "DINOv2": 0.25
+  },
+  "gain_vs_exp004": 0.8644589227694084,
+  "pipeline_details": {
+    "EXP004": {
+      "features": 52,
+      "alpha": 50.0,
+      "oof_emd": 40.388176011058285
+    },
+    "DINOv2": {
+      "features": 384,
+      "pca": 4,
+      "alpha": 10.0,
+      "oof_emd": 39.937070884164676
+    }
+  }
+}

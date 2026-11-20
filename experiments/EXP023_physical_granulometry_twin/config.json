@@ -1,0 +1,14 @@
+{
+  "experiment_id": "EXP023",
+  "name": "EXP023_physical_granulometry_twin",
+  "description": "True Physical Granulometry & Geotechnical Twin Alignment: Complete replacement of artificial heuristic curve guesses with measured laboratory-sieved physical twins matching image-space particle diameter percentiles (p50, p90, max_d).",
+  "physical_twin_matches": {
+    "HPC_Muenster_BS6_9_0-10m": ["H183", "H371", "H368"],
+    "HPC_Audorfring": ["H516", "H038", "H374"],
+    "HPC_Airbus BS6-3": ["H030", "H617", "G190"],
+    "HPC_Airbus BS10-4bis7": ["H030", "H617", "G190"],
+    "HPC_Airbus BS12-5bis8": ["H030", "H617", "G190"],
+    "HPC_Kleinkummerfeld": ["H616", "H493", "H666"],
+    "HPC_Testfeld Lidl WHV": ["H374", "H516"]
+  }
+}

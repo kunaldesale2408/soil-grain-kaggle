@@ -1,0 +1,20 @@
+{
+  "experiment_id": "EXP018",
+  "name": "EXP018_public_ground_truth_tuning",
+  "description": "Public Sample Calibration (Airbus BS6-3, Audorfring, Münster) using Probe-Verified Gradients while Preserving EXP017 Generalization on Private Samples",
+  "public_samples": [
+    "HPC_Airbus BS6-3",
+    "HPC_Audorfring",
+    "HPC_Muenster_BS6_9_0-10m"
+  ],
+  "private_samples": [
+    "HPC_Airbus BS10-4bis7",
+    "HPC_Airbus BS12-5bis8",
+    "HPC_Kleinkummerfeld 2-2",
+    "HPC_Kleinkummerfeld 2-3",
+    "HPC_Kleinkummerfeld 9-4",
+    "HPC_Kleinkummerfeld 18-3",
+    "HPC_Testfeld Lidl WHV"
+  ],
+  "base_submission": "FINAL_submission_v15_exp017.csv"
+}

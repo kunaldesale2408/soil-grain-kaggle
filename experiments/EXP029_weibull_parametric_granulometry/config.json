@@ -1,0 +1,32 @@
+{
+  "experiment_id": "EXP029",
+  "model_name": "Weibull Parametric Granulometry Hybrid (PLS-2 + KNN-4 + BayesianRidge)",
+  "target_parameterization": [
+    "log10(lambda)",
+    "log(k)"
+  ],
+  "num_samples": 24,
+  "domain_invariance_z_cutoff": 3.5,
+  "selected_features": [
+    "octave_energy_0",
+    "octave_kurtosis_0",
+    "octave_energy_1",
+    "octave_kurtosis_1",
+    "octave_energy_2",
+    "octave_kurtosis_2",
+    "octave_kurtosis_3",
+    "octave_kurtosis_4",
+    "octave_kurtosis_5",
+    "energy_log_centroid",
+    "morph_energy_2.0mm",
+    "morph_loss_2.0mm",
+    "morph_energy_4.0mm",
+    "morph_loss_4.0mm",
+    "local_roughness_mean",
+    "local_roughness_p75",
+    "local_roughness_p90",
+    "num_stones_gt2mm",
+    "num_stones_gt6mm",
+    "edge_density"
+  ]
+}

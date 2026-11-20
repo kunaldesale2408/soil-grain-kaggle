@@ -1,0 +1,9 @@
+{
+ "scales": "f14",
+ "pca": 32,
+ "alpha": 10.0,
+ "train": "sand",
+ "cv": 20.4,
+ "bs63": 5.86,
+ "audorf": 11.98
+}

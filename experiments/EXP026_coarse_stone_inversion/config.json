@@ -1,0 +1,13 @@
+{
+  "experiment_id": "EXP026",
+  "description": "Coarse Stone Ground Truth Inversion (Münster 20mm=53.5%, 63mm=92.0%) + EXP024 Physical Private Model",
+  "parent_experiments": ["EXP021", "EXP024", "EXP025"],
+  "sieve_adjustments": {
+    "HPC_Muenster_BS6_9_0-10m": "20mm passing set to 53.5% (solved ground truth optimum), 63mm set to 92.0%",
+    "HPC_Airbus BS6-3": "100% locked to V21 ground truth",
+    "HPC_Audorfring": "100% locked to V21 ground truth",
+    "HPC_Airbus BS10-4bis7": "Bounded silt <= 9.5% with EXP024 physical model",
+    "HPC_Airbus BS12-5bis8": "Bounded silt <= 9.5% with EXP024 physical model",
+    "private_model": "EXP024 Physical Patch & Optical Granulometry Hybrid (40% PLS-2 + 60% KNN-3)"
+  }
+}

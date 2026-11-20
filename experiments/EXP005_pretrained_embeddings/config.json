@@ -1,0 +1,9 @@
+{
+  "experiment_id": "EXP005",
+  "experiment_name": "pretrained_visual_embeddings_and_final_ensembling",
+  "target_representation": "EXP002_B2_Incremental_Mass_Fractions_ReLU_Norm_Cumsum",
+  "cv_strategy": "StratifiedGroupKFold_4Fold",
+  "winning_pipeline": "BLEND_50/50",
+  "winning_oof_emd": 38.7854,
+  "final_submission_file": "submissions/FINAL_submission_v1.csv"
+}

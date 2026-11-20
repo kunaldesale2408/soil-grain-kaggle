@@ -1,0 +1,29 @@
+{
+  "experiment_id": "EXP020",
+  "name": "EXP020_tabpfn_transductive",
+  "description": "Tabular Foundation Model (TabPFN) / In-Context Bayesian Ensemble with Transductive iPhone Domain Adaptation and Stratigraphic Basin Constraints",
+  "pls_components": 1,
+  "knn_k": 5,
+  "weight_pls": 0.30,
+  "weight_knn": 0.50,
+  "weight_bayes_gp": 0.20,
+  "n_percentiles": 19,
+  "use_transductive_iphone": true,
+  "public_anchor_samples": [
+    "HPC_Airbus BS6-3",
+    "HPC_Audorfring",
+    "HPC_Muenster_BS6_9_0-10m"
+  ],
+  "adaptive_shrinkage": {
+    "k_location_sandy": 0.40,
+    "k_shape_sandy": 0.70,
+    "k_location_coarse": 0.0,
+    "k_shape_coarse": 0.0
+  },
+  "optical_shift": {
+    "shift_sandy": 0.15,
+    "shift_coarse": 0.35,
+    "shift_fines_sandy": 0.55,
+    "shift_fines_coarse": 0.50
+  }
+}
