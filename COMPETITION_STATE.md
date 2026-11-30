@@ -1,5 +1,22 @@
 # Competition State: Soil Grain Size Distribution
 
+## FINAL RESULT — 2026-11-30
+- **Private leaderboard rank: 8 / 1030 teams** (top 1 %).
+- **Private score: 9.44533** (log-weighted EMD, lower is better; range 0–500).
+- Final picks: **v39 + v40** (Kaggle scores the better of the two; v39 was selected).
+- Winner: Hanif Noer Rofiq, 5.35954. Top-7 snapshot:
+  1. Hanif Noer Rofiq — 5.35954
+  2. JeovaAnderson — 6.40655
+  3. Shivam Sharma — 7.61606
+  4. Youssef Aboelwafa — 7.79923
+  5. Komil Parmar — 8.63023
+  6. Rezaul — 8.79245
+  7. Kainwang Roger — 9.00107
+  8. **Kunal Desale — 9.44533**
+- Repo made public after deadline: github.com/kunaldesale2408/soil-grain-kaggle.
+
+---
+
 ## 2026-11-05 AUDIT: READ THIS FIRST (supersedes the claims below)
 - **Leaderboard:** 739 teams, deadline 2026-11-30 11:00 UTC. 7 teams have public 0.00000 (fully probed), and we are rank 57.
   The public LB (3 samples) is solved by everyone serious. **Only the 7 private samples decide the result.**
@@ -38,7 +55,8 @@
   **v39** = v37's private rows + exact public rows. Public **0.00001**, rank 11 (ref 58596914). 0.00000 can't be reached
   reliably (Kaggle's scorer noise is about 8e-6). The exact labels don't change any private-side decision (DINO checks re-run). v39's private rows equal
   v37's. **v40** = v38's private rows + exact public rows (ref 58597550, public 0.00001). **Final picks: v39 + v40**
-  (they replace v37 + v38: identical private rows, exact public rows, so weakly better).
+  (they replace v37 + v38: identical private rows, exact public rows, so weakly better). **The user confirmed v39 + v40 ticked
+  on 2026-11-24.** Nothing is left before the 2026-11-30 11:00 UTC deadline.
 - **Work in progress:** `probing/` recovers the exact public labels (31 probes, 5/day). `experiments/EXP030_native_granulometry/`
   measures the test photos directly and calibrates on the decoded labels.
 
